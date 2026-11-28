@@ -14,7 +14,7 @@
         <img class="logo" src="loon-badge.png" alt="" width="56" height="56" />
         <h1>Privacy policy</h1>
       </header>
-      <p class="muted">Effective November 26, 2026</p>
+      <p class="muted">Effective November 28, 2026</p>
 
       <p>
         LoonieToonie: Expense Tracker (“LoonieToonie”) is a household expense app. This policy explains what information it uses, where that information
@@ -88,15 +88,24 @@
       <h2>Paid plans (Loonie and Toonie)</h2>
       <ul>
         <li>
-          Plans are bought in the Android app through <strong>Google Play</strong>. Google handles the payment;
+          In the Android app, plans are bought through <strong>Google Play</strong>. Google handles the payment;
           LoonieToonie never sees your card or payment details. See the
           <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
         </li>
         <li>
-          <strong>RevenueCat</strong> checks purchases with Google Play for LoonieToonie. It receives your Google Play
-          purchase records (which plan, prices, dates, renewals), a random customer ID that LoonieToonie creates for you
+          On the web app, plans are paid by card. <strong>Stripe</strong> processes the card payment; LoonieToonie never
+          sees your card number. Stripe receives your card details, the email address you enter at checkout, and the other
+          billing details the checkout asks for. See
+          <a href="https://stripe.com/privacy">Stripe's privacy policy</a>.
+        </li>
+        <li>
+          <strong>RevenueCat</strong> checks purchases with Google Play for LoonieToonie, and runs the web checkout, the
+          subscription page, and the receipt emails. It receives your purchase
+          records (which plan, prices, dates, renewals), a random customer ID that LoonieToonie creates for you
           (not your name, email, or Google ID), and basic device information such as the app version, operating system,
-          and country. See <a href="https://www.revenuecat.com/privacy/">RevenueCat's privacy policy</a>.
+          and country. For a web purchase it also receives the email address you enter at checkout, to send your
+          receipts and subscription emails; LoonieToonie doesn't give it your email. See
+          <a href="https://www.revenuecat.com/privacy/">RevenueCat's privacy policy</a>.
         </li>
         <li>
           The LoonieToonie server keeps a copy of your current plan (which plan, until when, whether it renews, where it
@@ -140,7 +149,7 @@
           <tr>
             <td>Your plan</td>
             <td>
-              Yes, if you bought one: which plan, until when, whether it renews, and the store, with a random customer ID,
+              Yes, if you bought one: which plan, until when, whether it renews, and where it was bought (Google Play or the web), with a random customer ID,
               linked to your Google account ID. No payment details.
             </td>
           </tr>
@@ -169,7 +178,8 @@
         </li>
         <li><strong>Plaid</strong>, which connects to your bank when you link an account (web app).</li>
         <li>
-          <strong>Google Play</strong> and <strong>RevenueCat</strong>, which handle and check purchases of the paid plans.
+          <strong>Google Play</strong>, <strong>Stripe</strong>, and <strong>RevenueCat</strong>, which handle and check
+          purchases of the paid plans.
         </li>
         <li><strong>Fly.io</strong>, which hosts the LoonieToonie server in Toronto, Canada.</li>
       </ul>
@@ -184,7 +194,8 @@
         <li>Unlink your bank and card accounts on the Account page; this deletes their access keys from the server.</li>
         <li>Delete Ask conversations in Ask's History.</li>
         <li>
-          Cancel a paid plan in Google Play → Payments &amp; subscriptions; deleting your data doesn't cancel it.
+          Cancel a paid plan where you bought it (Google Play → Payments &amp; subscriptions, or Manage subscription
+          on the web app); deleting your data doesn't cancel it.
         </li>
         <li>
           Delete the <strong>LoonieToonie</strong> folder from your Google Drive to remove your receipts, transactions, and
