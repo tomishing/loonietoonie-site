@@ -6,7 +6,7 @@
     <title>LoonieToonie: Expense Tracker</title>
     <meta
       name="description"
-      content="LoonieToonie: Expense Tracker shows where your household's money actually goes. Made for Canadian households: scan receipts, import bank and card statements, and ask about your spending. Android app and web app, with your data in your own Google Drive."
+      content="LoonieToonie: Expense Tracker shows where your household's money actually goes. Made for Canadian households: sync your bank and cards, scan receipts on your phone, and ask where you could save. Free plan, or Loonie and Toonie plans. Android app and web app, with your data in your own Google Drive."
     />
     <link rel="canonical" href="https://loonietoonietracker.com/" />
     <meta property="og:type" content="website" />
@@ -33,7 +33,8 @@
         </a>
         <div class="topbar-links">
           <a href="#features">Features</a>
-          <a href="#canada">Canada</a>
+          <a href="#ask">Ask</a>
+          <a href="#plans">Plans</a>
           <a href="#privacy">Privacy</a>
           <a class="pill" href="https://app.loonietoonietracker.com/">Open web app</a>
         </div>
@@ -47,8 +48,8 @@
           <p class="eyebrow">Made for Canadian households</p>
           <h1>See where your household's money actually goes.</h1>
           <p class="hero-lead">
-            Scan receipts, import your bank and card statements, and see your spending by category, by store, and month
-            by month. No budgets to set up. Just what you really spend.
+            Sync your bank and cards, scan receipts on your phone, and see your spending by category, by store, and
+            month by month. Then ask where you could save. No budgets to set up. Just what you really spend.
           </p>
           <div class="actions">
             <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.loonietoonie.app">
@@ -61,7 +62,8 @@
           </div>
           <ul class="hero-points">
             <li>Made for Canada</li>
-            <li>Free to use</li>
+            <li>Free plan</li>
+            <li>Bank and card sync</li>
             <li>Android and web</li>
             <li>Your data in your Google Drive</li>
             <li>No ads</li>
@@ -111,7 +113,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 21h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
             </div>
             <h3>Web app</h3>
-            <p>Made for a bigger screen. Review and edit, import statement files, and scan receipt photos from any browser.</p>
+            <p>Made for a bigger screen. Sync your bank and cards, import statement files, review and edit, and ask where you could save.</p>
           </div>
         </div>
       </div>
@@ -143,25 +145,19 @@
     <section class="section">
       <div class="wrap feature reverse">
         <div class="feature-text">
-          <p class="kicker">Receipts and statements</p>
+          <p class="kicker">Bank sync and receipts</p>
           <h2>Every purchase, with or without a receipt</h2>
           <p>
-            Scan receipts in English, French, or Japanese and each item gets its own category, so one Costco run can be
-            split between groceries and household supplies. Import the statements you download from your bank to catch
-            everything else.
+            Link your bank and cards once on the web app, and new charges come in on their own, already sorted into
+            categories. Scan receipts on your phone in English, French, or Japanese, and each item gets its own
+            category, so one Costco run can be split between groceries and household supplies.
           </p>
           <ul class="checks">
-            <li>CSV and OFX/QFX statement files from any bank or card</li>
-            <li>Charges are matched with your receipts, so nothing counts twice</li>
+            <li>Automatic bank and card sync through Plaid with a Loonie or Toonie plan</li>
+            <li>Receipts are matched with their bank or card charge, so nothing counts twice</li>
+            <li>No plan? Import the CSV or OFX/QFX statement files your bank offers</li>
             <li>Change a store's category once and every charge from it follows, including future ones</li>
           </ul>
-          <div class="soon">
-            <span class="soon-tag">Coming soon</span>
-            <p>
-              <strong>Automatic bank sync on the web app.</strong> Connect your bank and card accounts once, and new
-              charges come in on their own, with no statement files to download.
-            </p>
-          </div>
         </div>
         <div class="feature-media pair">
           <div class="phone back">
@@ -214,20 +210,21 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="ask">
       <div class="wrap feature">
         <div class="feature-text">
           <p class="kicker">Ask</p>
-          <h2>Just ask, in your own words</h2>
+          <h2>Find out where you could save</h2>
           <p>
-            Ask about your spending in plain language, in your own language. The numbers are worked out from your own
-            records, and conversations are saved so you can pick them up on either device.
+            Ask in plain language, in your own language. LoonieToonie looks at your own spending, month by month and
+            category by category, and tells you where you have room to cut back, with amounts next to what you usually
+            spend. Conversations are saved so you can pick them up on either device.
           </p>
           <div class="bubbles">
-            <span>What did I spend the most on this month?</span>
+            <span>Where could I cut back to save $500 a month?</span>
+            <span>Which categories went up the most this month?</span>
             <span>How does this month compare with my usual month?</span>
             <span>How much did we spend on dining out since January?</span>
-            <span>Where could I cut back to save $500 a month?</span>
           </div>
         </div>
         <div class="feature-media">
@@ -235,6 +232,52 @@
             <img src="img/ask.webp" width="600" height="1200" loading="lazy" alt="Ask screen: a question about October groceries answered with totals per store" />
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="plans">
+      <div class="wrap">
+        <p class="kicker">Plans</p>
+        <h2>Start free. Add bank sync when you want it.</h2>
+        <p class="section-lead">
+          One plan covers your account on the Android app and the web app. Buy Loonie or Toonie in the Android app
+          (Google Play); it works on the web app too.
+        </p>
+        <div class="tiles plans">
+          <div class="tile plan">
+            <h3>Free</h3>
+            <p class="plan-price"><strong>CA$0</strong></p>
+            <ul class="checks">
+              <li>15 receipt scans a month</li>
+              <li>5 Ask questions a month</li>
+              <li>Statement import, Patterns, CSV export</li>
+            </ul>
+          </div>
+          <div class="tile plan">
+            <h3>Loonie</h3>
+            <p class="plan-price"><strong>CA$4.99</strong> a month or <strong>CA$39.99</strong> a year</p>
+            <ul class="checks">
+              <li><strong>Bank and card sync: 2 banks</strong> (web app)</li>
+              <li>300 receipt scans a month</li>
+              <li>50 Ask questions a month</li>
+              <li>Everything in Free</li>
+            </ul>
+          </div>
+          <div class="tile plan plan-top">
+            <h3>Toonie</h3>
+            <p class="plan-price"><strong>CA$6.99</strong> a month or <strong>CA$55.99</strong> a year</p>
+            <ul class="checks">
+              <li><strong>Bank and card sync: 4 banks</strong> (web app)</li>
+              <li>300 receipt scans a month</li>
+              <li>50 Ask questions a month</li>
+              <li>Everything in Free</li>
+            </ul>
+          </div>
+        </div>
+        <p class="note">
+          All your accounts and cards at one bank count as one bank. Google Play adds applicable taxes. Subscriptions
+          renew until you cancel in Google Play; see the <a href="terms.html">terms of service</a>.
+        </p>
       </div>
     </section>
 
@@ -265,8 +308,8 @@
           </div>
         </div>
         <p class="note">
-          Automatic bank sync through Plaid is coming to the web app; for now it is open to invited households only. The
-          Android app uses statement import.
+          Bank sync uses Plaid: you sign in to your bank through Plaid, and LoonieToonie never sees your bank password.
+          Its server in Canada keeps only an encrypted access key for each linked bank, which is removed when you unlink.
         </p>
       </div>
     </section>
@@ -277,8 +320,8 @@
         <img src="loon-badge.png" alt="" width="72" height="72" />
         <h2>Start seeing your spending clearly</h2>
         <p class="cta-plan">
-          <strong>Free to use.</strong> Paid plans, Loonie and Toonie, with more receipt scans and Ask questions plus
-          automatic bank sync on the web app, are coming soon.
+          <strong>Free to start.</strong> Add bank and card sync, more receipt scans and more Ask questions with
+          <a href="#plans">Loonie or Toonie</a>.
         </p>
         <div class="actions">
           <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.loonietoonie.app">
@@ -294,8 +337,7 @@
         <p>
           <a href="privacy.html">Privacy policy</a> ·
           <a href="terms.html">Terms of service</a> ·
-          <a href="delete.html">Delete your data</a> ·
-          <a href="https://github.com/tomishing/Loonietoonie">Source code</a>
+          <a href="delete.html">Delete your data</a>
         </p>
         <p>© 2026 LoonieToonie: Expense Tracker. Google Play and the Google Play logo are trademarks of Google LLC.</p>
       </div>

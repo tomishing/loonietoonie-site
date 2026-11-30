@@ -562,8 +562,28 @@ footer {
   font-size: 0.95rem;
 }
 
-.tiles.canada {
+.tiles.canada,
+.tiles.plans {
   grid-template-columns: repeat(3, 1fr);
+}
+
+.plan .plan-price {
+  margin: 4px 0 0;
+  color: var(--muted);
+}
+
+.plan .plan-price strong {
+  color: var(--text-h);
+  font-size: 1.35rem;
+}
+
+.plan .checks {
+  margin-top: 16px;
+  font-size: 0.95rem;
+}
+
+.plan-top {
+  border: 2px solid var(--accent);
 }
 
 .tile-mark {
@@ -647,6 +667,10 @@ footer {
   font-size: 1.05rem;
 }
 
+.cta-plan a {
+  color: #fff;
+}
+
 .cta-plan strong {
   color: #fff;
 }
@@ -721,6 +745,10 @@ footer {
     grid-template-columns: 1fr 1fr;
   }
 
+  .tiles.plans {
+    grid-template-columns: 1fr;
+  }
+
   .section {
     padding: 64px 0;
   }
@@ -737,7 +765,8 @@ footer {
   }
 
   .tiles,
-  .tiles.canada {
+  .tiles.canada,
+  .tiles.plans {
     grid-template-columns: 1fr;
   }
 
