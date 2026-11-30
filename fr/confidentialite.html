@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="fr-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Politique de confidentialité de LoonieToonie : suivi des dépenses</title>
+    <meta name="description" content="Ce que LoonieToonie : suivi des dépenses utilise, où ces renseignements sont conservés et qui les reçoit." />
+    <link rel="canonical" href="https://loonietoonietracker.com/fr/confidentialite.html" />
+    <link rel="alternate" hreflang="en-CA" href="https://loonietoonietracker.com/privacy.html" />
+    <link rel="alternate" hreflang="fr-CA" href="https://loonietoonietracker.com/fr/confidentialite.html" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <main>
+      <p class="lang-switch"><a href="../privacy.html" hreflang="en" lang="en">English</a></p>
+      <header>
+        <img class="logo" src="../loon-badge.png" alt="" width="56" height="56" />
+        <h1>Politique de confidentialité</h1>
+      </header>
+      <p class="muted">En vigueur le 30 novembre 2026</p>
+
+      <p>
+        LoonieToonie : suivi des dépenses («&nbsp;LoonieToonie&nbsp;») est une application de suivi des dépenses du
+        ménage. Cette politique explique quels renseignements elle utilise, où ils sont conservés et qui d’autre les
+        reçoit. En bref&nbsp;: vos données de dépenses se trouvent dans votre propre Google Drive, LoonieToonie ne garde
+        aucune base de données de celles-ci, et elles ne sont jamais vendues ni utilisées pour de la publicité.
+      </p>
+
+      <h2>Compte Google et Google Drive</h2>
+      <p>Vous vous connectez avec Google. LoonieToonie demande seulement les autorisations suivantes&nbsp;:</p>
+      <ul>
+        <li><strong>Votre nom, votre adresse courriel et votre photo de profil</strong>, pour afficher qui est connecté.</li>
+        <li>
+          <strong>L’accès aux fichiers que LoonieToonie crée dans votre Google Drive</strong> (l’autorisation
+          <code>drive.file</code>). LoonieToonie ne peut ni voir ni modifier aucun autre fichier de votre Drive.
+        </li>
+      </ul>
+      <p>
+        Grâce à cette autorisation, LoonieToonie crée un dossier et une feuille de calcul <strong>LoonieToonie</strong>
+        dans votre Drive. Vos reçus, leurs articles, les photos de reçus, les transactions bancaires et de cartes
+        importées, vos catégories et vos paramètres (dont le type de ménage et la province que vous choisissez pour la
+        comparaison avec des ménages semblables) y sont enregistrés. Vous pouvez les ouvrir, les modifier, les exporter ou
+        les supprimer dans Google Drive en tout temps.
+      </p>
+      <p>
+        L’utilisation par LoonieToonie des renseignements reçus des API de Google respecte la
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">politique sur les données des
+        utilisateurs des services d’API Google</a> (Google API Services User Data Policy), y compris ses exigences
+        d’utilisation limitée.
+      </p>
+
+      <h2>Reçus</h2>
+      <ul>
+        <li>Le texte d’une photo ou d’un PDF de reçu est lu <strong>sur votre appareil</strong>.</li>
+        <li>
+          Ce texte est envoyé à <strong>Anthropic</strong> (Claude) pour en tirer le magasin, la date, les articles et les
+          catégories. La photo elle-même n’est envoyée que si le texte seul n’a pas pu être lu correctement, une seule
+          fois.
+        </li>
+        <li>Une fois le reçu enregistré, sa photo est conservée dans votre dossier Google Drive.</li>
+      </ul>
+
+      <h2>Comptes bancaires et cartes de crédit</h2>
+      <ul>
+        <li>
+          Vous pouvez importer un relevé téléchargé du site Web de votre banque (CSV, OFX ou QFX). Le fichier est lu sur
+          le serveur de LoonieToonie et n’y est pas conservé; ses transactions sont enregistrées dans votre feuille de
+          calcul Google Drive. LoonieToonie ne se connecte jamais à votre banque pour cela.
+        </li>
+        <li>
+          Pour suggérer des catégories, les noms de commerçants que l’application n’a jamais vus (par exemple «&nbsp;IGA
+          EXTRA #8123 LAVAL QC&nbsp;») sont envoyés à <strong>Anthropic</strong> (Claude), sans montants, dates ni numéros
+          de compte.
+        </li>
+        <li>
+          <strong>Liaison d’une banque (application Web, forfaits Loonie et Toonie).</strong> L’application Android ne
+          relie pas de banques. Dans l’application Web, les personnes qui ont un forfait payant (et les ménages invités à
+          l’essayer) peuvent relier un compte au lieu d’importer des relevés; les points suivants ne s’appliquent qu’à
+          elles.
+        </li>
+        <li>
+          Si vous reliez un compte, vous vous connectez à votre banque par l’intermédiaire de <strong>Plaid</strong>.
+          Votre nom d’utilisateur et votre mot de passe bancaires sont transmis à Plaid, jamais à LoonieToonie. Consultez
+          la <a href="https://plaid.com/legal/#end-user-privacy-policy">politique de confidentialité de Plaid pour les
+          utilisateurs finaux</a>.
+        </li>
+        <li>
+          Plaid remet à LoonieToonie une clé d’accès pour les comptes liés. Elle est <strong>chiffrée et conservée sur le
+          serveur de LoonieToonie</strong>, jamais dans votre feuille de calcul, et sert uniquement à importer vos
+          transactions.
+        </li>
+        <li>
+          Les transactions importées (date, commerçant, montant, catégorie) sont enregistrées dans votre feuille de calcul
+          Google Drive.
+        </li>
+        <li>Délier un compte révoque l’accès de LoonieToonie chez Plaid et supprime sa clé d’accès du serveur.</li>
+        <li>
+          Si votre forfait payant prend fin, vos comptes liés sont déliés de la même façon 7 jours plus tard
+          (l’application Web affiche la date). Les transactions déjà importées restent dans votre feuille de calcul.
+        </li>
+      </ul>
+
+      <h2>Forfaits payants (Loonie et Toonie)</h2>
+      <ul>
+        <li>
+          Dans l’application Android, les forfaits sont achetés par <strong>Google Play</strong>. Google traite le
+          paiement; LoonieToonie ne voit jamais votre carte ni vos renseignements de paiement. Consultez les
+          <a href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</a>.
+        </li>
+        <li>
+          Dans l’application Web, les forfaits sont payés par carte. <strong>Stripe</strong> traite le paiement par carte;
+          LoonieToonie ne voit jamais votre numéro de carte. Stripe reçoit les détails de votre carte, l’adresse courriel
+          que vous entrez lors du paiement et les autres renseignements de facturation que le paiement demande. Consultez
+          la <a href="https://stripe.com/fr-ca/privacy">politique de confidentialité de Stripe</a>.
+        </li>
+        <li>
+          <strong>RevenueCat</strong> vérifie les achats auprès de Google Play pour LoonieToonie et gère le paiement en
+          ligne, la page d’abonnement et les courriels de reçu. Il reçoit vos données d’achat (forfait, prix, dates,
+          renouvellements), un identifiant client aléatoire que LoonieToonie crée pour vous (pas votre nom, votre courriel
+          ni votre identifiant Google) et des renseignements de base sur l’appareil, comme la version de l’application,
+          le système d’exploitation et le pays. Pour un achat dans l’application Web, il reçoit aussi l’adresse courriel
+          que vous entrez lors du paiement, afin de vous envoyer vos reçus et les courriels liés à l’abonnement;
+          LoonieToonie ne lui transmet pas votre courriel. Consultez la
+          <a href="https://www.revenuecat.com/privacy/">politique de confidentialité de RevenueCat</a>.
+        </li>
+        <li>
+          Le serveur de LoonieToonie conserve une copie de votre forfait actuel (lequel, jusqu’à quand, s’il se
+          renouvelle, où il a été acheté) pour savoir à quelles fonctionnalités vous avez droit, ainsi que l’identifiant
+          client aléatoire.
+        </li>
+      </ul>
+
+      <h2>Ask (questions sur vos dépenses)</h2>
+      <p>
+        Quand vous posez une question dans Ask, votre question et les chiffres de dépenses nécessaires pour y répondre
+        (totaux, catégories, magasins et achats tirés de votre feuille de calcul) sont envoyés à
+        <strong>Anthropic</strong> pour rédiger la réponse. Vos conversations sont enregistrées dans votre propre feuille
+        de calcul LoonieToonie, pour que vous puissiez y revenir; vous pouvez les supprimer dans Ask (History) ou dans la
+        feuille de calcul. Le serveur de LoonieToonie ne les conserve pas.
+      </p>
+
+      <h2>Ce que le serveur de LoonieToonie conserve</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Renseignement</th>
+            <th>Conservé?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Reçus, transactions, photos, catégories, conversations Ask</td>
+            <td>
+              Non. Ils se trouvent dans votre Google Drive. Le serveur les lit brièvement pour répondre aux demandes de
+              l’application.
+            </td>
+          </tr>
+          <tr>
+            <td>Clés d’accès Plaid des comptes liés</td>
+            <td>Oui, chiffrées, jusqu’à ce que vous déliiez le compte.</td>
+          </tr>
+          <tr>
+            <td>Votre utilisation chaque mois</td>
+            <td>
+              Oui&nbsp;: le nombre de numérisations de reçus, de questions Ask et d’importations de relevés que vous
+              faites chaque mois, et le nombre de jetons Claude qu’elles ont nécessités, liés à l’identifiant de votre
+              compte Google. Jamais le texte des reçus, vos questions ni votre courriel. Sert aux limites mensuelles et au
+              contrôle des coûts.
+            </td>
+          </tr>
+          <tr>
+            <td>Votre forfait</td>
+            <td>
+              Oui, si vous en avez acheté un&nbsp;: lequel, jusqu’à quand, s’il se renouvelle et où il a été acheté
+              (Google Play ou le Web), avec un identifiant client aléatoire, lié à l’identifiant de votre compte Google.
+              Aucun renseignement de paiement.
+            </td>
+          </tr>
+          <tr>
+            <td>Votre connexion</td>
+            <td>Conservée sur votre appareil sous forme de session chiffrée, pas dans une base de données du serveur.</td>
+          </tr>
+          <tr>
+            <td>Journaux du serveur</td>
+            <td>Les parties de l’application utilisées et à quel moment, pas le contenu des reçus ni des transactions.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Qui reçoit vos renseignements</h2>
+      <ul>
+        <li>
+          <strong>Google</strong>, qui conserve votre feuille de calcul et vos photos dans votre Drive. Dans
+          l’application Android, la reconnaissance de texte sur l’appareil (Google ML Kit) envoie aussi à Google des
+          données de diagnostic à des fins d’analyse d’utilisation&nbsp;: modèle d’appareil et version du système,
+          version de l’application, performances et codes d’erreur, avec un identifiant propre à l’installation qui ne
+          vous identifie pas. Aucun texte ni aucune image de reçu n’en fait partie.
+        </li>
+        <li>
+          <strong>Anthropic</strong>, qui lit le texte des reçus (et parfois une photo), suggère des catégories pour les
+          noms de commerçants des relevés importés et répond aux questions Ask.
+        </li>
+        <li><strong>Plaid</strong>, qui se connecte à votre banque quand vous reliez un compte (application Web).</li>
+        <li>
+          <strong>Google Play</strong>, <strong>Stripe</strong> et <strong>RevenueCat</strong>, qui traitent et vérifient
+          les achats des forfaits payants.
+        </li>
+        <li><strong>Fly.io</strong>, qui héberge le serveur de LoonieToonie à Toronto, au Canada.</li>
+      </ul>
+      <p>
+        Chacun traite les données selon ses propres conditions. LoonieToonie ne vend, ne loue ni ne communique vos
+        renseignements à qui que ce soit d’autre, n’affiche pas de publicité et n’utilise pas vos données à des fins
+        publicitaires.
+      </p>
+
+      <h2>Renseignements communiqués à l’extérieur du Québec</h2>
+      <p>
+        Le serveur de LoonieToonie est en Ontario. Certains des fournisseurs ci-dessus traitent des renseignements à
+        l’extérieur du Canada, surtout aux États-Unis&nbsp;: Anthropic (texte des reçus, noms de commerçants, questions
+        Ask), Plaid (liaison bancaire), Stripe et RevenueCat (achats), et Google (Drive, Google Play, ML Kit). Ces
+        renseignements y sont soumis aux lois de ces pays. LoonieToonie leur transmet seulement ce qui est nécessaire au
+        service décrit, et chacun les traite selon ses conditions et sa politique de confidentialité, liées ci-dessus.
+      </p>
+
+      <h2>Vos droits et la personne responsable</h2>
+      <p>
+        Vous pouvez demander à accéder aux renseignements personnels que LoonieToonie détient sur vous, à les faire
+        corriger ou à les faire supprimer, et retirer votre consentement en tout temps (voir
+        <a href="supprimer.html">Supprimer vos données</a>). Le développeur de LoonieToonie est la personne responsable de
+        la protection des renseignements personnels. Pour toute demande ou plainte, écrivez à
+        <a href="mailto:loonietoonietracker.dev@gmail.com">loonietoonietracker.dev@gmail.com</a>; une réponse vous sera
+        donnée dans les 30 jours. Si la réponse ne vous satisfait pas, vous pouvez vous adresser à la
+        <a href="https://www.cai.gouv.qc.ca/">Commission d’accès à l’information du Québec</a> ou au
+        <a href="https://www.priv.gc.ca/fr/">Commissariat à la protection de la vie privée du Canada</a>.
+      </p>
+
+      <h2>Supprimer vos données</h2>
+      <p>
+        Étape par étape, y compris pour supprimer seulement certaines données&nbsp;:
+        <a href="supprimer.html">Supprimer vos données</a>. En bref&nbsp;:
+      </p>
+      <ul>
+        <li>
+          Déliez vos comptes bancaires et vos cartes à la page Account; cela supprime leurs clés d’accès du serveur.
+        </li>
+        <li>Supprimez les conversations Ask dans l’historique d’Ask (History).</li>
+        <li>
+          Annulez un forfait payant là où vous l’avez acheté (Google Play → Paiements et abonnements, ou Manage
+          subscription dans l’application Web); la suppression de vos données ne l’annule pas.
+        </li>
+        <li>
+          Supprimez le dossier <strong>LoonieToonie</strong> de votre Google Drive pour effacer vos reçus, vos
+          transactions et vos conversations.
+        </li>
+        <li>
+          Retirez l’accès de LoonieToonie à votre compte Google à l’adresse
+          <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+        </li>
+      </ul>
+
+      <h2>Changements et coordonnées</h2>
+      <p>
+        Si cette politique change, la nouvelle version sera publiée sur cette page avec une nouvelle date d’entrée en
+        vigueur. Vous pouvez poser vos questions à
+        <a href="mailto:loonietoonietracker.dev@gmail.com">loonietoonietracker.dev@gmail.com</a> ou par la
+        <a href="https://github.com/tomishing/loonietoonie-site/issues">page GitHub du site de LoonieToonie</a>. Les
+        <a href="conditions.html">conditions d’utilisation</a> couvrent l’utilisation de l’application et les forfaits
+        payants.
+      </p>
+
+      <footer><a href="index.html">Accueil de LoonieToonie : suivi des dépenses</a></footer>
+    </main>
+  </body>
+</html>

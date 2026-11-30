@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Supprimer vos données de LoonieToonie : suivi des dépenses</title>
+    <meta name="description" content="Comment supprimer votre compte et vos données LoonieToonie : suivi des dépenses, en totalité ou en partie." />
+    <link rel="canonical" href="https://loonietoonietracker.com/fr/supprimer.html" />
+    <link rel="alternate" hreflang="en-CA" href="https://loonietoonietracker.com/delete.html" />
+    <link rel="alternate" hreflang="fr-CA" href="https://loonietoonietracker.com/fr/supprimer.html" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <main>
+      <p class="lang-switch"><a href="../delete.html" hreflang="en" lang="en">English</a></p>
+      <header>
+        <img class="logo" src="../loon-badge.png" alt="" width="56" height="56" />
+        <h1>Supprimer vos données</h1>
+      </header>
+
+      <p>
+        LoonieToonie : suivi des dépenses n’a pas de compte distinct ni de base de données de vos dépenses. Vous vous
+        connectez avec Google, et vos reçus, photos, transactions, conversations Ask et paramètres sont enregistrés dans
+        un dossier <strong>LoonieToonie</strong> dans <strong>votre propre Google Drive</strong>. Vous les supprimez
+        donc vous-même, immédiatement, sans attendre personne.
+      </p>
+      <p class="muted">
+        L’application est pour l’instant en anglais seulement&nbsp;: les noms des boutons sont indiqués tels qu’ils y
+        apparaissent.
+      </p>
+
+      <h2>Tout supprimer</h2>
+      <ol>
+        <li>
+          <strong>Banques liées (application Web seulement)&nbsp;:</strong> si vous avez relié une banque ou une carte
+          par Plaid, ouvrez Account et touchez <strong>Unlink</strong> pour chacune. Cela supprime sa clé d’accès du
+          serveur de LoonieToonie. L’application Android ne relie jamais de banques; la plupart des gens peuvent donc
+          sauter cette étape.
+        </li>
+        <li>
+          <strong>Vos données&nbsp;:</strong> dans <a href="https://drive.google.com">Google Drive</a>, supprimez le
+          dossier <strong>LoonieToonie</strong>, puis videz la corbeille de Drive (sinon, Drive garde les fichiers
+          supprimés pendant 30 jours).
+        </li>
+        <li>
+          <strong>L’accès de LoonieToonie&nbsp;:</strong> à l’adresse
+          <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, choisissez
+          <strong>LoonieToonie Tracker</strong> et retirez son accès. Cela met fin à votre compte&nbsp;: LoonieToonie ne
+          peut plus rien lire ni créer dans votre Drive.
+        </li>
+        <li>
+          <strong>Sur votre téléphone&nbsp;:</strong> déconnectez-vous à la page Account (Sign out) ou désinstallez
+          l’application. Votre connexion n’est conservée que sur votre appareil et disparaît avec elle.
+        </li>
+        <li>
+          <strong>Un forfait payant&nbsp;:</strong> la suppression de vos données ne l’annule pas. Annulez-le là où vous
+          l’avez acheté (Google Play → Paiements et abonnements, ou Manage subscription dans l’application Web).
+        </li>
+      </ol>
+
+      <h2>Supprimer seulement certaines données</h2>
+      <ul>
+        <li>Un reçu&nbsp;: ouvrez-le et touchez <strong>Delete</strong>.</li>
+        <li>
+          Un relevé importé&nbsp;: Account → Accounts &amp; cards → touchez <strong>Import history</strong> sous le
+          compte → <strong>Undo</strong> à côté du fichier.
+        </li>
+        <li>Une conversation Ask&nbsp;: Ask → <strong>History</strong> → l’icône de corbeille à côté de la conversation.</li>
+        <li>Votre type de ménage et votre province&nbsp;: Account → Your household → <strong>Clear</strong>.</li>
+      </ul>
+      <p>
+        Ces actions retirent les données de l’application, mais la feuille de calcul garde chaque ligne, marquée
+        <code>deleted</code> = <code>TRUE</code>, pour que vos autres appareils voient le changement. Pour effacer une
+        ligne pour de bon, supprimez-la dans votre feuille de calcul LoonieToonie dans Google Drive (onglets
+        <code>receipts</code>, <code>items</code>, <code>bank_transactions</code> et <code>chat_messages</code>), et
+        supprimez la photo d’un reçu du dossier <strong>receipts</strong> qui se trouve dans le dossier LoonieToonie.
+      </p>
+
+      <h2>Ce que le serveur conserve</h2>
+      <p>
+        Rien de vos dépenses. Les journaux du serveur indiquent quelles parties de l’application ont été utilisées et à
+        quel moment, avec l’identifiant de votre compte Google, mais sans le contenu des reçus ni des transactions. Si
+        vous souhaitez qu’on en retire tout ce qui est lié à votre compte, ou si vous avez besoin d’aide pour supprimer
+        vos données, écrivez à
+        <a href="mailto:loonietoonietracker.dev@gmail.com">loonietoonietracker.dev@gmail.com</a>.
+      </p>
+      <p>
+        Consultez la <a href="confidentialite.html">politique de confidentialité</a> pour savoir ce que LoonieToonie
+        utilise et qui le reçoit.
+      </p>
+
+      <footer><a href="index.html">Accueil de LoonieToonie : suivi des dépenses</a></footer>
+    </main>
+  </body>
+</html>
