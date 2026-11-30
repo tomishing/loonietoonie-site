@@ -586,6 +586,26 @@ footer {
   border: 2px solid var(--accent);
 }
 
+.plan-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+@media (prefers-color-scheme: dark) {
+  .plan-badge {
+    color: #2b1830;
+  }
+}
+
+.plan-badge + h3 {
+  margin-top: 10px;
+}
+
 .tile-mark {
   display: inline-grid;
   place-items: center;
