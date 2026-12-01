@@ -121,7 +121,15 @@
               "name": "Avec quelles banques la synchronisation bancaire fonctionne-t-elle?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "La synchronisation bancaire passe par Plaid, qui se connecte aux grandes banques canadiennes et à de nombreuses caisses et coopératives de crédit. Elle est incluse dans les forfaits Loonie (2 banques) et Toonie (4 banques) et se configure dans l’application Web. Sans forfait, ou si votre banque n’est pas offerte, vous pouvez importer les fichiers de relevés CSV ou OFX/QFX que propose votre banque."
+                "text": "La synchronisation bancaire passe par Plaid, qui se connecte aux grandes banques canadiennes et à de nombreuses caisses et coopératives de crédit. Elle est incluse dans les forfaits Loonie (2 banques) et Toonie (4 banques) et se configure dans l’application Web. Sans forfait, ou si la synchronisation n’est pas offerte pour votre banque, vous pouvez importer les fichiers de relevés CSV ou OFX/QFX que propose votre banque."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Pourquoi mon loyer payé par virement Interac n’est-il pas compté comme une dépense?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Les banques et Plaid classent chaque virement Interac comme un virement, car ils ne peuvent pas distinguer un loyer d’un envoi à un ami ou à votre propre compte; LoonieToonie l’exclut donc d’abord de vos dépenses. Ouvrez la transaction dans Transactions, touchez Changer la catégorie et choisissez Logement, Loyer et hypothèque. Laissez « Toutes les transactions de …, y compris les nouvelles » coché, et vos prochains virements à la même personne ou à la même adresse compteront aussi comme loyer."
               }
             },
             {
@@ -129,7 +137,7 @@
               "name": "Peut-il lire les reçus en français du Québec?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Oui. Les reçus sont lus en français, en anglais et en japonais, et chaque article reçoit sa propre catégorie. Les taxes comme la TPS, la TVQ, la TVH et la TVP sont séparées des articles."
+                "text": "Oui. Les reçus sont lus en français, en anglais et en japonais, et chaque article est classé par catégorie. Les taxes comme la TPS, la TVQ, la TVH et la TVP sont séparées des articles."
               }
             },
             {
@@ -238,7 +246,7 @@
         <h2>Le même LoonieToonie sur votre téléphone et votre ordinateur</h2>
         <p class="section-lead">
           Connectez-vous avec le même compte Google sur les deux. Ils partagent une feuille de calcul dans votre Google
-          Drive&nbsp;: un reçu numérisé à la caisse apparaît sur votre portable, et une modification faite sur le Web
+          Drive&nbsp;: un reçu numérisé à la caisse apparaît sur votre ordinateur, et une modification faite sur le Web
           apparaît dans l’application.
         </p>
 
@@ -248,7 +256,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 18h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
             </div>
             <h3>Application Android</h3>
-            <p>Pensée pour la file à la caisse. Photographiez un reçu&nbsp;: le texte est lu sur votre téléphone et transformé en articles et en catégories.</p>
+            <p>Pratique dès le passage à la caisse. Photographiez un reçu&nbsp;: le texte est lu sur votre téléphone et transformé en articles et en catégories.</p>
           </div>
           <div class="flow-link" aria-hidden="true"><span></span></div>
           <div class="flow-node flow-center">
@@ -282,7 +290,7 @@
           </p>
           <ul class="checks">
             <li>Dépenses par catégorie et par magasin</li>
-            <li>Ce mois-ci à côté d’un mois habituel</li>
+            <li>Vos dépenses du mois comparées à vos dépenses habituelles</li>
             <li>Comparaison avec les moyennes de Statistique Canada pour les ménages comme le vôtre</li>
           </ul>
         </div>
@@ -302,14 +310,14 @@
           <p>
             Reliez votre banque et vos cartes une seule fois dans l’application Web, et les nouvelles transactions
             arrivent d’elles-mêmes, déjà classées par catégorie. Numérisez vos reçus avec votre téléphone, en français,
-            en anglais ou en japonais, et chaque article reçoit sa propre catégorie&nbsp;: une même visite chez Costco
+            en anglais ou en japonais, et chaque article est classé par catégorie&nbsp;: une même visite chez Costco
             peut ainsi être répartie entre l’épicerie et les articles ménagers.
           </p>
           <ul class="checks">
             <li>Synchronisation automatique des comptes et des cartes par Plaid avec un forfait Loonie ou Toonie</li>
             <li>Les reçus sont jumelés à leur transaction bancaire ou de carte, pour que rien ne compte en double</li>
             <li>Pas de forfait? Importez les relevés CSV ou OFX/QFX qu’offre votre banque</li>
-            <li>Changez la catégorie d’un magasin une fois, et toutes ses transactions suivent, y compris les prochaines</li>
+            <li>Changez la catégorie d’un magasin une fois, pour appliquer ce changement à toutes ses transactions, y compris les prochaines</li>
           </ul>
         </div>
         <div class="feature-media pair">
@@ -326,13 +334,13 @@
     <section class="section alt" id="canada">
       <div class="wrap">
         <p class="kicker">Conçu au Canada</p>
-        <h2>Fait pour la façon dont les ménages canadiens dépensent</h2>
+        <h2>Une application pensée pour les ménages canadiens</h2>
         <p class="section-lead">Des huards aux pièces de deux dollars, en passant par les reçus du Québec, LoonieToonie est pensé pour le Canada.</p>
         <div class="tiles canada">
           <div class="tile">
             <span class="tile-mark">$</span>
             <h3>Le dollar canadien d’abord</h3>
-            <p>Les montants sont en CAD par défaut, et les autres devises restent à part quand vous voyagez.</p>
+            <p>Les montants sont affichés en dollars canadiens par défaut, et les autres devises restent à part quand vous voyagez.</p>
           </div>
           <div class="tile">
             <span class="tile-mark">FR</span>
@@ -352,7 +360,7 @@
           <div class="tile">
             <span class="tile-mark">🚇</span>
             <h3>Connaît les services locaux</h3>
-            <p>STM, Compass, PRESTO, TTC, OC Transpo et d’autres services publics sont classés pour vous.</p>
+            <p>Les dépenses de transport en commun (STM, Compass, PRESTO, TTC, OC Transpo, entre autres) sont classées automatiquement.</p>
           </div>
           <div class="tile">
             <span class="tile-mark">🍁</span>
@@ -370,20 +378,45 @@
           <h2>Découvrez où vous pourriez économiser</h2>
           <p>
             Posez vos questions simplement, dans votre langue. LoonieToonie examine vos propres dépenses, mois par mois et
-            catégorie par catégorie, et vous indique où vous avez de la marge pour réduire, avec les montants à côté de
+            catégorie par catégorie, et vous indique quelles dépenses vous pourriez réduire en comparant les montants à
             ce que vous dépensez d’habitude. Les conversations sont enregistrées pour que vous puissiez les reprendre sur
             l’un ou l’autre appareil.
           </p>
           <div class="bubbles">
-            <span>Où pourrais-je couper pour économiser 500 $ par mois?</span>
+            <span>Quelles dépenses pourrais-je réduire pour économiser 500 $ par mois?</span>
             <span>Quelles catégories ont le plus augmenté ce mois-ci?</span>
-            <span>Comment ce mois-ci se compare-t-il à un mois habituel?</span>
+            <span>Ai-je dépensé plus ou moins que d’habitude ce mois-ci?</span>
             <span>Combien avons-nous dépensé au restaurant depuis janvier?</span>
           </div>
         </div>
         <div class="feature-media">
           <div class="phone">
             <img src="../img/ask.webp" width="600" height="1200" loading="lazy" alt="Écran Ask : une question sur l’épicerie d’octobre, avec les totaux par magasin" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="habits">
+      <div class="wrap">
+        <p class="kicker">Adapté à vous</p>
+        <h2>Il apprend de vos corrections</h2>
+        <p class="section-lead">LoonieToonie commence avec des catégories pratiques et s’améliore à l’usage. Corrigez une chose une fois, et elle reste corrigée.</p>
+        <div class="tiles three">
+          <div class="tile">
+            <span class="tile-mark">↻</span>
+            <h3>Une fois, pour de bon</h3>
+            <p>Placez un magasin ou un virement Interac dans une autre catégorie une seule fois, et toutes ses transactions suivent, y compris les prochaines. Un loyer payé par virement Interac peut compter dans Logement.</p>
+          </div>
+          <div class="tile">
+            <span class="tile-mark">🧾</span>
+            <h3>Les noms de vos reçus</h3>
+            <p>Quand un reçu correspond à une transaction bancaire, le nom du magasin sur le reçu remplace dès lors le texte peu clair de la banque.</p>
+          </div>
+          <div class="tile">
+            <span class="tile-mark">✎</span>
+            <h3>Vos propres catégories</h3>
+            <p>Ajoutez ou renommez des catégories et des sous-catégories dans votre feuille de calcul. La numérisation des reçus suit les descriptions que vous écrivez.</p>
           </div>
         </div>
       </div>
@@ -454,7 +487,7 @@
           </div>
           <div class="tile">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="m6 6 12 12" stroke="currentColor" stroke-width="2"/></svg>
-            <h3>Aucune publicité, aucune vente</h3>
+            <h3>Aucune publicité ni vente de données</h3>
             <p>Nous n’avons aucune base de données de vos dépenses, et vos données ne sont jamais vendues.</p>
           </div>
           <div class="tile">
@@ -482,11 +515,15 @@
           </details>
           <details>
             <summary>Avec quelles banques la synchronisation bancaire fonctionne-t-elle?</summary>
-            <p>La synchronisation bancaire passe par Plaid, qui se connecte aux grandes banques canadiennes et à de nombreuses caisses et coopératives de crédit. Elle est incluse dans les forfaits Loonie (2 banques) et Toonie (4 banques) et se configure dans l’application Web. Sans forfait, ou si votre banque n’est pas offerte, vous pouvez importer les fichiers de relevés CSV ou OFX/QFX que propose votre banque.</p>
+            <p>La synchronisation bancaire passe par Plaid, qui se connecte aux grandes banques canadiennes et à de nombreuses caisses et coopératives de crédit. Elle est incluse dans les forfaits Loonie (2 banques) et Toonie (4 banques) et se configure dans l’application Web. Sans forfait, ou si la synchronisation n’est pas offerte pour votre banque, vous pouvez importer les fichiers de relevés CSV ou OFX/QFX que propose votre banque.</p>
+          </details>
+          <details>
+            <summary>Pourquoi mon loyer payé par virement Interac n’est-il pas compté comme une dépense?</summary>
+            <p>Les banques et Plaid classent chaque virement Interac comme un virement, car ils ne peuvent pas distinguer un loyer d’un envoi à un ami ou à votre propre compte; LoonieToonie l’exclut donc d’abord de vos dépenses. Ouvrez la transaction dans Transactions, touchez Changer la catégorie et choisissez Logement, Loyer et hypothèque. Laissez « Toutes les transactions de …, y compris les nouvelles » coché, et vos prochains virements à la même personne ou à la même adresse compteront aussi comme loyer.</p>
           </details>
           <details>
             <summary>Peut-il lire les reçus en français du Québec?</summary>
-            <p>Oui. Les reçus sont lus en français, en anglais et en japonais, et chaque article reçoit sa propre catégorie. Les taxes comme la TPS, la TVQ, la TVH et la TVP sont séparées des articles.</p>
+            <p>Oui. Les reçus sont lus en français, en anglais et en japonais, et chaque article est classé par catégorie. Les taxes comme la TPS, la TVQ, la TVH et la TVP sont séparées des articles.</p>
           </details>
           <details>
             <summary>Où sont stockées mes données?</summary>

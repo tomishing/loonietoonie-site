@@ -125,6 +125,14 @@
             },
             {
               "@type": "Question",
+              "name": "Why isn't my rent e-Transfer counted as spending?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Banks and Plaid label every Interac e-Transfer as a transfer, because they can't tell rent from money sent to a friend or to your own account, so LoonieToonie leaves it out of your spending at first. Open the charge in Transactions, tap Change category, and choose Housing, Rent & Mortgage. Keep \"All charges from …, including new ones\" ticked, and future e-Transfers to the same person or address are counted as rent too."
+              }
+            },
+            {
+              "@type": "Question",
               "name": "Can it read French receipts from Québec?",
               "acceptedAnswer": {
                 "@type": "Answer",
@@ -382,6 +390,31 @@
       </div>
     </section>
 
+    <section class="section alt" id="habits">
+      <div class="wrap">
+        <p class="kicker">Made to fit you</p>
+        <h2>It learns from your corrections</h2>
+        <p class="section-lead">LoonieToonie starts with sensible categories and gets better as you use it. Fix something once, and it stays fixed.</p>
+        <div class="tiles three">
+          <div class="tile">
+            <span class="tile-mark">↻</span>
+            <h3>Change once, applies to all</h3>
+            <p>Move a store or an e-Transfer to another category once, and every charge from it follows, including future ones. Rent paid by e-Transfer can count as Housing.</p>
+          </div>
+          <div class="tile">
+            <span class="tile-mark">🧾</span>
+            <h3>Names from your receipts</h3>
+            <p>When a receipt matches a bank charge, the store name on the receipt replaces the bank's unclear text from then on.</p>
+          </div>
+          <div class="tile">
+            <span class="tile-mark">✎</span>
+            <h3>Your own categories</h3>
+            <p>Add or rename categories and subcategories in your spreadsheet. Receipt scanning follows the descriptions you write.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="plans">
       <div class="wrap">
         <p class="kicker">Plans</p>
@@ -474,6 +507,10 @@
           <details>
             <summary>Which banks does bank sync work with?</summary>
             <p>Bank and card sync uses Plaid, which connects to major Canadian banks and many credit unions. It comes with the Loonie (2 banks) and Toonie (4 banks) plans and is set up in the web app. Without a plan, or if your bank isn't available, you can import the CSV or OFX/QFX statement files your bank offers.</p>
+          </details>
+          <details>
+            <summary>Why isn't my rent e-Transfer counted as spending?</summary>
+            <p>Banks and Plaid label every Interac e-Transfer as a transfer, because they can't tell rent from money sent to a friend or to your own account, so LoonieToonie leaves it out of your spending at first. Open the charge in Transactions, tap Change category, and choose Housing, Rent &amp; Mortgage. Keep "All charges from …, including new ones" ticked, and future e-Transfers to the same person or address are counted as rent too.</p>
           </details>
           <details>
             <summary>Can it read French receipts from Québec?</summary>
