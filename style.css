@@ -100,12 +100,6 @@ a {
 }
 
 /* French home page: the app itself is still in English */
-.hero-lang-note {
-  margin: 12px 0 0;
-  font-size: 0.9rem;
-  opacity: 0.85;
-}
-
 /* English / Français link at the top of the text pages */
 .lang-switch {
   margin: 0 0 8px;
