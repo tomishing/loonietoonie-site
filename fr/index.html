@@ -26,6 +26,149 @@
     <link rel="icon" type="image/png" href="../favicon.png" />
     <link rel="preload" href="../fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../style.css" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://loonietoonietracker.com/#org",
+          "name": "LoonieToonie",
+          "url": "https://loonietoonietracker.com/",
+          "logo": "https://loonietoonietracker.com/loon-badge.png"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://loonietoonietracker.com/#app",
+          "name": "LoonieToonie : suivi des dépenses",
+          "alternateName": "LoonieToonie",
+          "description": "Suivi des dépenses pour les ménages canadiens : synchronisation bancaire, numérisation des reçus en français et en anglais, dépenses par catégorie et par magasin, et une fonction Ask qui montre où vous pourriez économiser. Vos données restent dans votre propre Google Drive.",
+          "url": "https://loonietoonietracker.com/fr/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Android, Web",
+          "downloadUrl": "https://play.google.com/store/apps/details?id=com.loonietoonie.app",
+          "installUrl": "https://play.google.com/store/apps/details?id=com.loonietoonie.app",
+          "inLanguage": [
+            "en-CA",
+            "fr-CA"
+          ],
+          "image": "https://loonietoonietracker.com/img/og-image.jpg",
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada"
+          },
+          "publisher": {
+            "@id": "https://loonietoonietracker.com/#org"
+          },
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Gratuit",
+              "price": "0",
+              "priceCurrency": "CAD"
+            },
+            {
+              "@type": "Offer",
+              "name": "Loonie, mensuel",
+              "price": "4.99",
+              "priceCurrency": "CAD"
+            },
+            {
+              "@type": "Offer",
+              "name": "Loonie, annuel",
+              "price": "39.99",
+              "priceCurrency": "CAD"
+            },
+            {
+              "@type": "Offer",
+              "name": "Toonie, mensuel",
+              "price": "6.99",
+              "priceCurrency": "CAD"
+            },
+            {
+              "@type": "Offer",
+              "name": "Toonie, annuel",
+              "price": "55.99",
+              "priceCurrency": "CAD"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://loonietoonietracker.com/fr/#site",
+          "url": "https://loonietoonietracker.com/fr/",
+          "name": "LoonieToonie : suivi des dépenses",
+          "inLanguage": "fr-CA",
+          "publisher": {
+            "@id": "https://loonietoonietracker.com/#org"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://loonietoonietracker.com/fr/#faq",
+          "inLanguage": "fr-CA",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "LoonieToonie peut-il remplacer Mint au Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Mint a fermé en 2024. LoonieToonie suit les dépenses d’un ménage canadien à partir de la synchronisation bancaire, des reçus numérisés et des fichiers de relevés bancaires, et montre où va l’argent par catégorie, par magasin et mois par mois. Il n’y a aucune publicité, et vos données restent dans votre propre Google Drive."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Avec quelles banques la synchronisation bancaire fonctionne-t-elle?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La synchronisation bancaire passe par Plaid, qui se connecte aux grandes banques canadiennes et à de nombreuses caisses et coopératives de crédit. Elle est incluse dans les forfaits Loonie (2 banques) et Toonie (4 banques) et se configure dans l’application Web. Sans forfait, ou si votre banque n’est pas offerte, vous pouvez importer les fichiers de relevés CSV ou OFX/QFX que propose votre banque."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Peut-il lire les reçus en français du Québec?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Les reçus sont lus en français, en anglais et en japonais, et chaque article reçoit sa propre catégorie. Les taxes comme la TPS, la TVQ, la TVH et la TVP sont séparées des articles."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Où sont stockées mes données?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Dans une feuille de calcul et un dossier de votre propre Google Drive. LoonieToonie ne voit que les fichiers qu’il y a créés. Son serveur à Toronto n’a aucune base de données de vos dépenses; pour la synchronisation bancaire, il ne garde qu’une clé d’accès chiffrée pour chaque banque liée, qui est supprimée quand vous la déliez."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Combien ça coûte?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le forfait gratuit ne coûte rien et comprend 15 numérisations de reçus et 5 questions Ask par mois, ainsi que l’importation de relevés. Loonie coûte 4,99 $ par mois ou 39,99 $ par année, avec la synchronisation de 2 banques. Toonie coûte 6,99 $ par mois ou 55,99 $ par année, avec 4 banques. Les deux comprennent des numérisations de reçus illimitées (utilisation raisonnable) et 50 questions Ask par mois."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Y a-t-il une application iPhone?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pas encore. Sur iPhone, iPad, Mac ou PC, utilisez l’application Web à app.loonietoonietracker.com dans votre navigateur. Elle utilise le même compte Google et la même feuille de calcul que l’application Android."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Dois-je établir un budget?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Non. LoonieToonie ne demande ni budget ni objectif d’épargne. Il montre ce que vous dépensez vraiment, compare chaque mois à votre mois habituel et aux moyennes de Statistique Canada pour des ménages semblables, et Ask vous dit où vous pourriez réduire vos dépenses."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
   </head>
   <body class="home">
     <nav class="topbar">
@@ -39,6 +182,7 @@
           <a href="#ask">Ask</a>
           <a href="#forfaits">Forfaits</a>
           <a href="#confidentialite">Confidentialité</a>
+          <a href="#faq">FAQ</a>
           <a class="lang" href="../" hreflang="en-CA" lang="en">English</a>
           <a class="pill" href="https://app.loonietoonietracker.com/">Ouvrir l’app Web</a>
         </div>
@@ -324,6 +468,43 @@
           LoonieToonie ne voit jamais votre mot de passe bancaire. Son serveur au Canada ne garde qu’une clé d’accès
           chiffrée pour chaque banque liée, qui est supprimée quand vous la déliez.
         </p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <p class="kicker">FAQ</p>
+        <h2>Questions fréquentes</h2>
+        <div class="faq">
+          <details>
+            <summary>LoonieToonie peut-il remplacer Mint au Canada?</summary>
+            <p>Oui. Mint a fermé en 2024. LoonieToonie suit les dépenses d’un ménage canadien à partir de la synchronisation bancaire, des reçus numérisés et des fichiers de relevés bancaires, et montre où va l’argent par catégorie, par magasin et mois par mois. Il n’y a aucune publicité, et vos données restent dans votre propre Google Drive.</p>
+          </details>
+          <details>
+            <summary>Avec quelles banques la synchronisation bancaire fonctionne-t-elle?</summary>
+            <p>La synchronisation bancaire passe par Plaid, qui se connecte aux grandes banques canadiennes et à de nombreuses caisses et coopératives de crédit. Elle est incluse dans les forfaits Loonie (2 banques) et Toonie (4 banques) et se configure dans l’application Web. Sans forfait, ou si votre banque n’est pas offerte, vous pouvez importer les fichiers de relevés CSV ou OFX/QFX que propose votre banque.</p>
+          </details>
+          <details>
+            <summary>Peut-il lire les reçus en français du Québec?</summary>
+            <p>Oui. Les reçus sont lus en français, en anglais et en japonais, et chaque article reçoit sa propre catégorie. Les taxes comme la TPS, la TVQ, la TVH et la TVP sont séparées des articles.</p>
+          </details>
+          <details>
+            <summary>Où sont stockées mes données?</summary>
+            <p>Dans une feuille de calcul et un dossier de votre propre Google Drive. LoonieToonie ne voit que les fichiers qu’il y a créés. Son serveur à Toronto n’a aucune base de données de vos dépenses; pour la synchronisation bancaire, il ne garde qu’une clé d’accès chiffrée pour chaque banque liée, qui est supprimée quand vous la déliez.</p>
+          </details>
+          <details>
+            <summary>Combien ça coûte?</summary>
+            <p>Le forfait gratuit ne coûte rien et comprend 15 numérisations de reçus et 5 questions Ask par mois, ainsi que l’importation de relevés. Loonie coûte 4,99 $ par mois ou 39,99 $ par année, avec la synchronisation de 2 banques. Toonie coûte 6,99 $ par mois ou 55,99 $ par année, avec 4 banques. Les deux comprennent des numérisations de reçus illimitées (utilisation raisonnable) et 50 questions Ask par mois.</p>
+          </details>
+          <details>
+            <summary>Y a-t-il une application iPhone?</summary>
+            <p>Pas encore. Sur iPhone, iPad, Mac ou PC, utilisez l’application Web à app.loonietoonietracker.com dans votre navigateur. Elle utilise le même compte Google et la même feuille de calcul que l’application Android.</p>
+          </details>
+          <details>
+            <summary>Dois-je établir un budget?</summary>
+            <p>Non. LoonieToonie ne demande ni budget ni objectif d’épargne. Il montre ce que vous dépensez vraiment, compare chaque mois à votre mois habituel et aux moyennes de Statistique Canada pour des ménages semblables, et Ask vous dit où vous pourriez réduire vos dépenses.</p>
+          </details>
+        </div>
       </div>
     </section>
 

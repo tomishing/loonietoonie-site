@@ -25,6 +25,149 @@
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="preload" href="fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://loonietoonietracker.com/#org",
+          "name": "LoonieToonie",
+          "url": "https://loonietoonietracker.com/",
+          "logo": "https://loonietoonietracker.com/loon-badge.png"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://loonietoonietracker.com/#app",
+          "name": "LoonieToonie: Expense Tracker",
+          "alternateName": "LoonieToonie",
+          "description": "Expense tracker for Canadian households: bank and card sync, receipt scanning in English and French, spending by category and store, and an Ask feature that shows where you could save. Data stays in your own Google Drive.",
+          "url": "https://loonietoonietracker.com/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Android, Web",
+          "downloadUrl": "https://play.google.com/store/apps/details?id=com.loonietoonie.app",
+          "installUrl": "https://play.google.com/store/apps/details?id=com.loonietoonie.app",
+          "inLanguage": [
+            "en-CA",
+            "fr-CA"
+          ],
+          "image": "https://loonietoonietracker.com/img/og-image.jpg",
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada"
+          },
+          "publisher": {
+            "@id": "https://loonietoonietracker.com/#org"
+          },
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Free",
+              "price": "0",
+              "priceCurrency": "CAD"
+            },
+            {
+              "@type": "Offer",
+              "name": "Loonie, monthly",
+              "price": "4.99",
+              "priceCurrency": "CAD"
+            },
+            {
+              "@type": "Offer",
+              "name": "Loonie, yearly",
+              "price": "39.99",
+              "priceCurrency": "CAD"
+            },
+            {
+              "@type": "Offer",
+              "name": "Toonie, monthly",
+              "price": "6.99",
+              "priceCurrency": "CAD"
+            },
+            {
+              "@type": "Offer",
+              "name": "Toonie, yearly",
+              "price": "55.99",
+              "priceCurrency": "CAD"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://loonietoonietracker.com/#site",
+          "url": "https://loonietoonietracker.com/",
+          "name": "LoonieToonie: Expense Tracker",
+          "inLanguage": "en-CA",
+          "publisher": {
+            "@id": "https://loonietoonietracker.com/#org"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://loonietoonietracker.com/#faq",
+          "inLanguage": "en-CA",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is LoonieToonie an alternative to Mint in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Mint closed in 2024. LoonieToonie tracks a Canadian household's spending from bank and card sync, scanned receipts, and bank statement files, and shows where the money goes by category, by store, and month by month. It has no ads, and your records stay in your own Google Drive."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which banks does bank sync work with?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Bank and card sync uses Plaid, which connects to major Canadian banks and many credit unions. It comes with the Loonie (2 banks) and Toonie (4 banks) plans and is set up in the web app. Without a plan, or if your bank isn't available, you can import the CSV or OFX/QFX statement files your bank offers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can it read French receipts from Québec?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Receipts are read in English, French, and Japanese, and each item gets its own category. Taxes such as GST, HST, PST, TPS, and TVQ are kept apart from the items."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where is my data stored?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In a spreadsheet and a folder in your own Google Drive. LoonieToonie can see only the files it created there. Its server in Toronto keeps no database of your spending; for bank sync it keeps only an encrypted access key for each linked bank, which is removed when you unlink."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does it cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Free plan costs nothing and includes 15 receipt scans and 5 Ask questions a month, plus statement import. Loonie is CA$4.99 a month or CA$39.99 a year, with bank sync for 2 banks. Toonie is CA$6.99 a month or CA$55.99 a year, with 4 banks. Both include unlimited receipt scans (fair use) and 50 Ask questions a month."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is there an iPhone app?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not yet. On an iPhone, iPad, Mac, or PC, use the web app at app.loonietoonietracker.com in your browser. It uses the same Google account and the same spreadsheet as the Android app."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I have to set up a budget?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. LoonieToonie doesn't ask for budgets or savings goals. It shows what you really spend, compares each month with your usual month and with Statistics Canada averages for similar households, and Ask tells you where you could cut back."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
   </head>
   <body class="home">
     <nav class="topbar">
@@ -38,6 +181,7 @@
           <a href="#ask">Ask</a>
           <a href="#plans">Plans</a>
           <a href="#privacy">Privacy</a>
+          <a href="#faq">FAQ</a>
           <a class="lang" href="fr/" hreflang="fr-CA" lang="fr-CA">Français</a>
           <a class="pill" href="https://app.loonietoonietracker.com/">Open web app</a>
         </div>
@@ -315,6 +459,43 @@
           Bank sync uses Plaid: you sign in to your bank through Plaid, and LoonieToonie never sees your bank password.
           Its server in Canada keeps only an encrypted access key for each linked bank, which is removed when you unlink.
         </p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <p class="kicker">FAQ</p>
+        <h2>Questions people ask</h2>
+        <div class="faq">
+          <details>
+            <summary>Is LoonieToonie an alternative to Mint in Canada?</summary>
+            <p>Yes. Mint closed in 2024. LoonieToonie tracks a Canadian household's spending from bank and card sync, scanned receipts, and bank statement files, and shows where the money goes by category, by store, and month by month. It has no ads, and your records stay in your own Google Drive.</p>
+          </details>
+          <details>
+            <summary>Which banks does bank sync work with?</summary>
+            <p>Bank and card sync uses Plaid, which connects to major Canadian banks and many credit unions. It comes with the Loonie (2 banks) and Toonie (4 banks) plans and is set up in the web app. Without a plan, or if your bank isn't available, you can import the CSV or OFX/QFX statement files your bank offers.</p>
+          </details>
+          <details>
+            <summary>Can it read French receipts from Québec?</summary>
+            <p>Yes. Receipts are read in English, French, and Japanese, and each item gets its own category. Taxes such as GST, HST, PST, TPS, and TVQ are kept apart from the items.</p>
+          </details>
+          <details>
+            <summary>Where is my data stored?</summary>
+            <p>In a spreadsheet and a folder in your own Google Drive. LoonieToonie can see only the files it created there. Its server in Toronto keeps no database of your spending; for bank sync it keeps only an encrypted access key for each linked bank, which is removed when you unlink.</p>
+          </details>
+          <details>
+            <summary>How much does it cost?</summary>
+            <p>The Free plan costs nothing and includes 15 receipt scans and 5 Ask questions a month, plus statement import. Loonie is CA$4.99 a month or CA$39.99 a year, with bank sync for 2 banks. Toonie is CA$6.99 a month or CA$55.99 a year, with 4 banks. Both include unlimited receipt scans (fair use) and 50 Ask questions a month.</p>
+          </details>
+          <details>
+            <summary>Is there an iPhone app?</summary>
+            <p>Not yet. On an iPhone, iPad, Mac, or PC, use the web app at app.loonietoonietracker.com in your browser. It uses the same Google account and the same spreadsheet as the Android app.</p>
+          </details>
+          <details>
+            <summary>Do I have to set up a budget?</summary>
+            <p>No. LoonieToonie doesn't ask for budgets or savings goals. It shows what you really spend, compares each month with your usual month and with Statistics Canada averages for similar households, and Ask tells you where you could cut back.</p>
+          </details>
+        </div>
       </div>
     </section>
 

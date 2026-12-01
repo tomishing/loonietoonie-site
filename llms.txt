@@ -1,0 +1,29 @@
+# LoonieToonie: Expense Tracker
+
+> LoonieToonie (LoonieToonie: Expense Tracker; in French, "LoonieToonie : suivi des dépenses") is an expense tracker made for Canadian households, on Android and the web. It shows where a household's money actually goes: spending by category, by store, and month by month, from bank and card sync, scanned receipts, and bank statement files. It has no budgets to set up and no ads, and the user's records stay in a spreadsheet in their own Google Drive.
+
+- Platforms: Android app (Google Play) and a web app that works in any browser, including on iPhone, iPad, Mac, and PC. Both share the same data through the user's Google account. There is no native iPhone app yet.
+- Bank and card sync: through Plaid, with major Canadian banks and many credit unions. Without it, users can import CSV or OFX/QFX statement files from their bank.
+- Receipts: scanned on the phone in English, French (including Québec receipts), and Japanese; each item gets its own category, and taxes (GST, HST, PST, TPS, TVQ) are kept apart. Receipts are matched with their bank charge so nothing counts twice.
+- Patterns: this month next to the usual month, changes by category, and a comparison with Statistics Canada averages for similar households in the user's province.
+- Ask: questions in plain language ("Where could I cut back to save $500 a month?") answered from the user's own spending.
+- Privacy: data lives in the user's Google Drive; the app can see only the files it created. The server runs in Toronto, Canada, keeps no database of spending, and stores only an encrypted Plaid access key per linked bank.
+- Languages: English and Canadian French (app, website, and receipts).
+- Alternative to: Mint (closed in 2024) for Canadians who want to see where their money goes.
+
+## Plans (Canadian dollars)
+
+- Free: CA$0. 15 receipt scans and 5 Ask questions a month, statement import, Patterns, CSV export.
+- Loonie: CA$4.99 a month or CA$39.99 a year. Bank and card sync for 2 banks, unlimited receipt scans (fair use), 50 Ask questions a month.
+- Toonie: CA$6.99 a month or CA$55.99 a year. Bank and card sync for 4 banks, otherwise the same as Loonie.
+- Plans can be bought in the Android app (Google Play) or on the web app (card payment through Stripe), and one plan covers both.
+
+## Links
+
+- [Home page](https://loonietoonietracker.com/): features, plans, and FAQ
+- [Page d'accueil en français](https://loonietoonietracker.com/fr/)
+- [Android app on Google Play](https://play.google.com/store/apps/details?id=com.loonietoonie.app)
+- [Web app](https://app.loonietoonietracker.com/)
+- [Privacy policy](https://loonietoonietracker.com/privacy.html)
+- [Terms of service](https://loonietoonietracker.com/terms.html)
+- [Delete your data](https://loonietoonietracker.com/delete.html)
