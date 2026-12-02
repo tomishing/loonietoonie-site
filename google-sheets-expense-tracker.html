@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Google Sheets expense tracker that fills itself | LoonieToonie: Expense Tracker</title>
+    <meta
+      name="description"
+      content="LoonieToonie: Expense Tracker saves your receipts, bank and card transactions, and categories in a Google Sheet in your own Drive. No typing into a template: scan receipts, import statements, and see where your money goes. Made for Canadian households."
+    />
+    <link rel="canonical" href="https://loonietoonietracker.com/google-sheets-expense-tracker.html" />
+    <link rel="alternate" hreflang="en-CA" href="https://loonietoonietracker.com/google-sheets-expense-tracker.html" />
+    <link rel="alternate" hreflang="fr-CA" href="https://loonietoonietracker.com/fr/suivi-depenses-google-sheets.html" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can LoonieToonie see my other Google Drive files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. LoonieToonie asks Google only for access to the files it creates itself: its spreadsheet and its folder. It can't open, list, or change anything else in your Drive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to my spreadsheet if I stop using LoonieToonie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It stays in your Google Drive, with everything in it. To delete it, delete the LoonieToonie folder in Drive and remove LoonieToonie's access to your Google account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the data in Excel or Numbers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Besides the Google Sheet, LoonieToonie exports your items or receipts as a CSV file for Excel, Numbers, or Google Sheets, with the filters you choose."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an Android phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The web app at app.loonietoonietracker.com works in any browser, on an iPhone, iPad, Mac, or PC. It uses the same Google account and the same spreadsheet as the Android app."
+          }
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <main>
+      <p class="lang-switch"><a href="fr/suivi-depenses-google-sheets.html" hreflang="fr-CA" lang="fr-CA">Français</a></p>
+      <header>
+        <img class="logo" src="loon-badge.png" alt="" width="56" height="56" />
+        <h1>An expense tracker that keeps everything in your own Google Sheet</h1>
+      </header>
+
+      <p>
+        A spreadsheet is a good home for your household's spending: you can open it, search it, and keep it for as long as
+        you like. Typing every purchase into one is the hard part. <strong>LoonieToonie: Expense Tracker</strong> fills a
+        Google Sheet in your own Drive for you, from receipts you scan, statements you import, and (on a paid plan) your
+        bank and cards, and sorts every purchase into a category.
+      </p>
+
+      <h2>How it works</h2>
+      <ol>
+        <li>Sign in with your Google account, in the Android app or the web app.</li>
+        <li>
+          LoonieToonie creates a <strong>LoonieToonie</strong> folder in your Google Drive, with a
+          <strong>LoonieToonie</strong> spreadsheet in it. Receipt photos go into the same folder.
+        </li>
+        <li>
+          Scan a receipt, import a <a href="statements/">bank statement file</a>, or sync your bank and cards. Each purchase
+          is saved as a row in your spreadsheet, with its category.
+        </li>
+        <li>
+          The app reads the spreadsheet to show where your money goes: by category, by store, and month by month, next to
+          a typical month and Statistics Canada averages for households like yours.
+        </li>
+      </ol>
+
+      <h2>What's in your spreadsheet</h2>
+      <table>
+        <thead>
+          <tr><th>Tab</th><th>What it holds</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>receipts</code></td><td>Each receipt: store, date, total, currency, and a link to its photo in your Drive</td></tr>
+          <tr><td><code>items</code></td><td>Every item on every receipt, with its own category and subcategory</td></tr>
+          <tr><td><code>bank_transactions</code></td><td>Card and bank transactions from statements or bank sync, with merchant and category</td></tr>
+          <tr><td><code>categories</code>, <code>subcategories</code></td><td>Your categories, which you can rename and add to</td></tr>
+          <tr><td>a few more</td><td>Your accounts and cards, import history, saved Ask conversations, and settings</td></tr>
+        </tbody>
+      </table>
+      <p class="muted">
+        Dates are written as YYYY-MM-DD and amounts with their currency, so nothing gets mixed up by your spreadsheet's
+        language. Deleted rows are kept and marked <code>deleted</code> = <code>TRUE</code>, so nothing disappears by
+        accident.
+      </p>
+
+      <h2>Why your own sheet</h2>
+      <ul>
+        <li>
+          <strong>You can always see it.</strong> Open the spreadsheet in Google Sheets any time. The Account page in the
+          app links straight to it.
+        </li>
+        <li>
+          <strong>It's yours to keep.</strong> If you stop using LoonieToonie, the spreadsheet stays in your Drive with
+          everything in it.
+        </li>
+        <li>
+          <strong>LoonieToonie sees only its own files.</strong> It asks Google for access only to the files it creates,
+          not to the rest of your Drive.
+        </li>
+        <li>
+          <strong>No spending database on our side.</strong> LoonieToonie's server, in Toronto, reads and writes your
+          spreadsheet while you use the app, and keeps no database of your spending.
+        </li>
+        <li>
+          <strong>Make it fit your household.</strong> Rename or add categories and subcategories in the spreadsheet.
+          Write a description for a subcategory, and receipt scanning follows it.
+        </li>
+      </ul>
+
+      <h2>Compared with a spreadsheet template</h2>
+      <table>
+        <thead>
+          <tr><th></th><th>Template</th><th>LoonieToonie</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Entering purchases</td><td>Typed by hand</td><td>Scanned receipts, imported statements, or bank sync</td></tr>
+          <tr><td>Categories</td><td>Chosen by you, each time</td><td>Suggested for every item and charge; move a store once and its charges follow</td></tr>
+          <tr><td>Receipt and card charge</td><td>Easy to count twice</td><td>Matched, so the purchase counts once</td></tr>
+          <tr><td>Taxes (GST, HST, PST, QST)</td><td>Mixed into prices</td><td>Kept apart</td></tr>
+          <tr><td>On your phone</td><td>Fiddly</td><td>Android app, and a web app for any browser</td></tr>
+          <tr><td>Where the data lives</td><td>Your Google Drive</td><td>Your Google Drive</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Questions</h2>
+      <h3>Can LoonieToonie see my other Google Drive files?</h3>
+      <p>
+        No. LoonieToonie asks Google only for access to the files it creates itself: its spreadsheet and its folder. It
+        can't open, list, or change anything else in your Drive.
+      </p>
+      <h3>What happens to my spreadsheet if I stop using LoonieToonie?</h3>
+      <p>
+        It stays in your Google Drive, with everything in it. To delete it, delete the LoonieToonie folder in Drive and
+        remove LoonieToonie's access to your Google account. See <a href="delete.html">Delete your data</a>.
+      </p>
+      <h3>Can I use the data in Excel or Numbers?</h3>
+      <p>
+        Yes. Besides the Google Sheet, LoonieToonie exports your items or receipts as a CSV file for Excel, Numbers, or
+        Google Sheets, with the filters you choose.
+      </p>
+      <h3>Do I need an Android phone?</h3>
+      <p>
+        No. The web app at app.loonietoonietracker.com works in any browser, on an iPhone, iPad, Mac, or PC. It uses the
+        same Google account and the same spreadsheet as the Android app.
+      </p>
+
+      <p>
+        The Free plan includes 15 receipt scans a month and statement import. See the <a href="./#plans">plans</a>, the
+        <a href="privacy.html">privacy policy</a>, or get started:
+      </p>
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.loonietoonie.app">Get the Android app</a> ·
+        <a href="https://app.loonietoonietracker.com/">Open the web app</a>
+      </p>
+
+      <p class="muted">Google Sheets and Google Drive are trademarks of Google LLC. LoonieToonie isn't affiliated with or endorsed by Google.</p>
+
+      <footer><a href="./">LoonieToonie: Expense Tracker home</a></footer>
+    </main>
+  </body>
+</html>

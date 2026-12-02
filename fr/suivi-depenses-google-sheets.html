@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fr-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Suivi des dépenses dans Google Sheets, sans saisie | LoonieToonie : suivi des dépenses</title>
+    <meta
+      name="description"
+      content="LoonieToonie : suivi des dépenses enregistre vos reçus, vos transactions bancaires et de carte et vos catégories dans une feuille de calcul Google Sheets de votre propre Drive. Sans modèle à remplir à la main : numérisez vos reçus, importez vos relevés et voyez où va votre argent. Conçu pour les ménages canadiens."
+    />
+    <link rel="canonical" href="https://loonietoonietracker.com/fr/suivi-depenses-google-sheets.html" />
+    <link rel="alternate" hreflang="en-CA" href="https://loonietoonietracker.com/google-sheets-expense-tracker.html" />
+    <link rel="alternate" hreflang="fr-CA" href="https://loonietoonietracker.com/fr/suivi-depenses-google-sheets.html" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="stylesheet" href="../style.css" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "fr-CA",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "LoonieToonie peut-il voir mes autres fichiers Google Drive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. LoonieToonie demande à Google l’accès seulement aux fichiers qu’il crée lui-même : sa feuille de calcul et son dossier. Il ne peut ni ouvrir, ni lister, ni modifier quoi que ce soit d’autre dans votre Drive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qu’arrive-t-il à ma feuille de calcul si j’arrête d’utiliser LoonieToonie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Elle reste dans votre Google Drive, avec tout son contenu. Pour la supprimer, supprimez le dossier LoonieToonie dans Drive et retirez l’accès de LoonieToonie à votre compte Google."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je utiliser les données dans Excel ou Numbers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. En plus de la feuille Google Sheets, LoonieToonie exporte vos articles ou vos reçus en fichier CSV pour Excel, Numbers ou Google Sheets, avec les filtres que vous choisissez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ai-je besoin d’un téléphone Android?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. L’application Web, à app.loonietoonietracker.com, fonctionne dans tout navigateur, sur iPhone, iPad, Mac ou PC. Elle utilise le même compte Google et la même feuille de calcul que l’application Android."
+          }
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <main>
+      <p class="lang-switch"><a href="../google-sheets-expense-tracker.html" hreflang="en" lang="en">English</a></p>
+      <header>
+        <img class="logo" src="../loon-badge.png" alt="" width="56" height="56" />
+        <h1>Un suivi des dépenses qui garde tout dans votre propre feuille Google Sheets</h1>
+      </header>
+
+      <p>
+        Une feuille de calcul est un bon endroit pour les dépenses de votre ménage : vous pouvez l’ouvrir, y chercher et la
+        garder aussi longtemps que vous voulez. Le plus difficile, c’est d’y saisir chaque achat.
+        <strong>LoonieToonie : suivi des dépenses</strong> remplit pour vous une feuille Google Sheets dans votre propre
+        Drive, à partir des reçus que vous numérisez, des relevés que vous importez et (avec un forfait payant) de votre
+        banque et de vos cartes, et classe chaque achat dans une catégorie.
+      </p>
+
+      <h2>Comment ça fonctionne</h2>
+      <ol>
+        <li>Connectez-vous avec votre compte Google, dans l’application Android ou l’application Web.</li>
+        <li>
+          LoonieToonie crée un dossier <strong>LoonieToonie</strong> dans votre Google Drive, avec une feuille de calcul
+          <strong>LoonieToonie</strong>. Les photos des reçus vont dans le même dossier.
+        </li>
+        <li>
+          Numérisez un reçu, importez un <a href="releves/">fichier de relevé bancaire</a> ou synchronisez votre banque et
+          vos cartes. Chaque achat est enregistré comme une ligne de votre feuille de calcul, avec sa catégorie.
+        </li>
+        <li>
+          L’application lit la feuille de calcul pour vous montrer où va votre argent : par catégorie, par magasin et mois
+          par mois, à côté d’un mois habituel et des moyennes de Statistique Canada pour les ménages comme le vôtre.
+        </li>
+      </ol>
+
+      <h2>Ce que contient votre feuille de calcul</h2>
+      <p class="muted">Les onglets portent des noms en anglais, les mêmes pour tout le monde.</p>
+      <table>
+        <thead>
+          <tr><th>Onglet</th><th>Contenu</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>receipts</code></td><td>Chaque reçu : magasin, date, total, devise et un lien vers sa photo dans votre Drive</td></tr>
+          <tr><td><code>items</code></td><td>Chaque article de chaque reçu, avec sa propre catégorie et sous-catégorie</td></tr>
+          <tr><td><code>bank_transactions</code></td><td>Les transactions de carte et de compte, venues des relevés ou de la synchronisation bancaire, avec le marchand et la catégorie</td></tr>
+          <tr><td><code>categories</code>, <code>subcategories</code></td><td>Vos catégories, que vous pouvez renommer et compléter</td></tr>
+          <tr><td>quelques autres</td><td>Vos comptes et cartes, l’historique des importations, les conversations Ask enregistrées et vos réglages</td></tr>
+        </tbody>
+      </table>
+      <p class="muted">
+        Les dates sont écrites sous la forme AAAA-MM-JJ et les montants avec leur devise, pour que la langue de votre
+        tableur ne mélange rien. Les lignes supprimées sont gardées et marquées <code>deleted</code> = <code>TRUE</code> :
+        rien ne disparaît par accident.
+      </p>
+
+      <h2>Pourquoi votre propre feuille</h2>
+      <ul>
+        <li>
+          <strong>Vous pouvez toujours la consulter.</strong> Ouvrez la feuille de calcul dans Google Sheets en tout temps.
+          La page Compte de l’application y mène directement.
+        </li>
+        <li>
+          <strong>Elle vous appartient.</strong> Si vous arrêtez d’utiliser LoonieToonie, la feuille de calcul reste dans
+          votre Drive avec tout son contenu.
+        </li>
+        <li>
+          <strong>LoonieToonie ne voit que ses propres fichiers.</strong> Il demande à Google l’accès seulement aux fichiers
+          qu’il crée, pas au reste de votre Drive.
+        </li>
+        <li>
+          <strong>Aucune base de données de vos dépenses chez nous.</strong> Le serveur de LoonieToonie, à Toronto, lit et
+          écrit votre feuille de calcul pendant que vous utilisez l’application, et ne garde aucune base de données de vos
+          dépenses.
+        </li>
+        <li>
+          <strong>Adaptez-la à votre ménage.</strong> Renommez ou ajoutez des catégories et des sous-catégories dans la
+          feuille de calcul. Écrivez une description pour une sous-catégorie, et la numérisation des reçus la suit.
+        </li>
+      </ul>
+
+      <h2>Comparé à un modèle de feuille de calcul</h2>
+      <table>
+        <thead>
+          <tr><th></th><th>Modèle</th><th>LoonieToonie</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Saisie des achats</td><td>À la main</td><td>Reçus numérisés, relevés importés ou synchronisation bancaire</td></tr>
+          <tr><td>Catégories</td><td>Choisies par vous, chaque fois</td><td>Suggérées pour chaque article et transaction; placez un magasin une fois et ses transactions suivent</td></tr>
+          <tr><td>Reçu et transaction de carte</td><td>Faciles à compter deux fois</td><td>Jumelés : l’achat compte une seule fois</td></tr>
+          <tr><td>Taxes (TPS, TVH, TVP, TVQ)</td><td>Mêlées aux prix</td><td>Séparées</td></tr>
+          <tr><td>Sur votre téléphone</td><td>Peu pratique</td><td>Application Android, et application Web pour tout navigateur</td></tr>
+          <tr><td>Où sont les données</td><td>Votre Google Drive</td><td>Votre Google Drive</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Questions</h2>
+      <h3>LoonieToonie peut-il voir mes autres fichiers Google Drive?</h3>
+      <p>
+        Non. LoonieToonie demande à Google l’accès seulement aux fichiers qu’il crée lui-même : sa feuille de calcul et son
+        dossier. Il ne peut ni ouvrir, ni lister, ni modifier quoi que ce soit d’autre dans votre Drive.
+      </p>
+      <h3>Qu’arrive-t-il à ma feuille de calcul si j’arrête d’utiliser LoonieToonie?</h3>
+      <p>
+        Elle reste dans votre Google Drive, avec tout son contenu. Pour la supprimer, supprimez le dossier LoonieToonie dans
+        Drive et retirez l’accès de LoonieToonie à votre compte Google. Voyez <a href="supprimer.html">Supprimer vos
+        données</a>.
+      </p>
+      <h3>Puis-je utiliser les données dans Excel ou Numbers?</h3>
+      <p>
+        Oui. En plus de la feuille Google Sheets, LoonieToonie exporte vos articles ou vos reçus en fichier CSV pour Excel,
+        Numbers ou Google Sheets, avec les filtres que vous choisissez.
+      </p>
+      <h3>Ai-je besoin d’un téléphone Android?</h3>
+      <p>
+        Non. L’application Web, à app.loonietoonietracker.com, fonctionne dans tout navigateur, sur iPhone, iPad, Mac ou
+        PC. Elle utilise le même compte Google et la même feuille de calcul que l’application Android.
+      </p>
+
+      <p>
+        Le forfait gratuit comprend 15 numérisations de reçus par mois et l’importation de relevés. Voyez les
+        <a href="./#forfaits">forfaits</a>, la <a href="confidentialite.html">politique de confidentialité</a>, ou
+        commencez :
+      </p>
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.loonietoonie.app&amp;hl=fr_CA">Obtenir l’application Android</a> ·
+        <a href="https://app.loonietoonietracker.com/">Ouvrir l’application Web</a>
+      </p>
+
+      <p class="muted">
+        Google Sheets et Google Drive sont des marques de commerce de Google LLC. LoonieToonie n’est ni affilié à Google ni
+        approuvé par cette entreprise.
+      </p>
+
+      <footer><a href="./">Accueil de LoonieToonie : suivi des dépenses</a></footer>
+    </main>
+  </body>
+</html>
