@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to download CIBC transactions as CSV or Quicken (OFX/QFX) | LoonieToonie</title>
+    <meta
+      name="description"
+      content="Step by step: download your CIBC credit card or bank account transactions from CIBC Online Banking as a CSV or Quicken file, then import them into LoonieToonie: Expense Tracker."
+    />
+    <link rel="canonical" href="https://loonietoonietracker.com/statements/cibc.html" />
+    <link rel="alternate" hreflang="en-CA" href="https://loonietoonietracker.com/statements/cibc.html" />
+    <link rel="alternate" hreflang="fr-CA" href="https://loonietoonietracker.com/fr/releves/cibc.html" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <main>
+      <p class="lang-switch"><a href="../fr/releves/cibc.html" hreflang="fr-CA" lang="fr-CA">Français</a></p>
+      <header>
+        <img class="logo" src="../loon-badge.png" alt="" width="56" height="56" />
+        <h1>Download your CIBC transactions</h1>
+      </header>
+      <p class="muted">
+        For CIBC credit cards, chequing, and savings accounts. Checked in CIBC Online Banking on December 2, 2026.
+      </p>
+
+      <h2>On CIBC Online Banking (web browser)</h2>
+      <ol>
+        <li>Sign in to <strong>CIBC Online Banking</strong> at cibc.com, in a web browser on a computer.</li>
+        <li>In the menu, under <strong>More</strong>, select <strong>Download Transactions</strong>.</li>
+        <li>Under <strong>Account</strong>, choose the account or credit card.</li>
+        <li>
+          Under <strong>Display</strong>, keep <strong>All since last download</strong>, or choose
+          <strong>All available</strong> or <strong>All within date range</strong>.
+        </li>
+        <li>Under <strong>Financial management software</strong>, choose <strong>Spreadsheet (CSV)</strong>.</li>
+        <li>Select <strong>Download Transactions</strong>. Repeat for each account or card you want to track.</li>
+      </ol>
+      <p class="muted">The CIBC Mobile Banking app can't download transaction files.</p>
+
+      <h2>Then import it into LoonieToonie</h2>
+      <p>
+        Add the CIBC account or card once, tap <strong>Import</strong>, and choose the file. The full steps are in
+        <a href="./#import">Import the file into LoonieToonie</a>.
+      </p>
+
+      <h2>Tips for CIBC files</h2>
+      <ul>
+        <li>
+          <strong>The newest transactions come next time.</strong> CIBC leaves out today's transactions and those of the
+          2 previous business days. Download again later; LoonieToonie skips what it already has.
+        </li>
+        <li>
+          <strong>Lots of history.</strong> For bank accounts and credit cards, CIBC lets you download transactions back to
+          December 2011. If a long period is too much for one file, CIBC asks you to choose a shorter date range.
+        </li>
+        <li>
+          <strong>The CSV has no header row.</strong> Its columns are the date, the description, money out, money in,
+          and for credit cards the card number with most digits hidden. LoonieToonie recognizes this layout. Under
+          <strong>Check before importing</strong>, make sure purchases show up under money out.
+        </li>
+        <li>
+          <strong>The date is the posting date.</strong> On a credit card, it can be a few days after you bought
+          something. If you also scan the receipt, LoonieToonie still matches the two, so the purchase counts once.
+        </li>
+        <li>
+          <strong>Card payments aren't spending.</strong> A payment to your CIBC card shows up in both the chequing file
+          and the card file. LoonieToonie marks it <strong>Not spending</strong>, so your purchases aren't counted twice.
+        </li>
+      </ul>
+
+      <p class="muted">
+        CIBC is a trademark of Canadian Imperial Bank of Commerce. LoonieToonie isn't affiliated with or endorsed by CIBC.
+        Bank websites change; if a step doesn't match what you see,
+        <a href="mailto:loonietoonietracker.dev@gmail.com">tell us</a>.
+      </p>
+
+      <footer><a href="./">All bank statement guides</a> · <a href="../">LoonieToonie home</a></footer>
+    </main>
+  </body>
+</html>
