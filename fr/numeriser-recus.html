@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fr-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Numériser vos reçus du Québec : TPS, TVQ et consigne à part | LoonieToonie</title>
+    <meta
+      name="description"
+      content="Numérisez vos reçus d’épicerie, de pharmacie, de la SAQ ou du dépanneur avec LoonieToonie : suivi des dépenses. Chaque article est classé par catégorie, la TPS, la TVQ et la consigne sont séparées, et le total est vérifié au cent près."
+    />
+    <link rel="canonical" href="https://loonietoonietracker.com/fr/numeriser-recus.html" />
+    <link rel="alternate" hreflang="fr-CA" href="https://loonietoonietracker.com/fr/numeriser-recus.html" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="stylesheet" href="../style.css" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "fr-CA",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ma photo de reçu est-elle envoyée sur Internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le texte du reçu est lu sur votre appareil. Seul ce texte est envoyé à Claude (Anthropic) pour trouver le magasin, la date, les articles et les catégories. La photo n’est envoyée qu’une fois, si le texte seul n’a pas pu être lu correctement. Elle est ensuite conservée dans votre propre Google Drive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Les reçus en anglais fonctionnent-ils aussi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. LoonieToonie lit les reçus en français, en anglais et en japonais, et l’application elle-même est offerte en français et en anglais."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de reçus puis-je numériser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le forfait gratuit comprend 15 numérisations de reçus par mois. Les forfaits Loonie et Toonie comprennent des numérisations illimitées (utilisation raisonnable). Vous pouvez aussi saisir un reçu à la main en tout temps."
+          }
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <img class="logo" src="../loon-badge.png" alt="" width="56" height="56" />
+        <h1>Numérisez vos reçus du Québec, article par article</h1>
+      </header>
+
+      <p>
+        Un reçu d’épicerie québécois contient bien plus qu’un total : des articles taxés et d’autres non, la TPS et la TVQ,
+        une consigne, parfois un rabais de membre. <strong>LoonieToonie : suivi des dépenses</strong> lit tout cela à partir
+        d’une photo, classe chaque article dans une catégorie et garde les taxes à part, pour que vous voyiez où va
+        vraiment l’argent de votre ménage.
+      </p>
+
+      <h2>Un exemple</h2>
+      <p class="muted">Reçu fictif d’une épicerie de Laval. Les catégories sont des suggestions, que vous pouvez changer.</p>
+      <table>
+        <thead>
+          <tr><th>Sur le reçu</th><th>Montant</th><th>Catégorie</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>LAIT 2% 2L</td><td>5,49</td><td>Épicerie › Produits laitiers et œufs</td></tr>
+          <tr><td>PAIN TRANCHÉ BLANC</td><td>3,99</td><td>Épicerie › Boulangerie</td></tr>
+          <tr><td>BANANES 1,234 kg @ 1,74/kg</td><td>2,15</td><td>Épicerie › Fruits et légumes frais</td></tr>
+          <tr><td>COCA-COLA 6X355ML</td><td>4,99</td><td>Épicerie › Boissons</td></tr>
+          <tr><td>CONSIGNE 6 X 0,10</td><td>0,60</td><td>Taxes et frais › Consignes et frais environnementaux</td></tr>
+          <tr><td>TPS 5%</td><td>0,25</td><td>Taxes et frais › Taxes de vente</td></tr>
+          <tr><td>TVQ 9,975%</td><td>0,50</td><td>Taxes et frais › Taxes de vente</td></tr>
+          <tr><td><strong>TOTAL</strong></td><td><strong>17,97</strong></td><td>Les lignes donnent exactement le total</td></tr>
+        </tbody>
+      </table>
+      <p class="muted">
+        Le sous-total, le mode de paiement et les numéros de TPS et de TVQ du commerçant ne deviennent pas des articles.
+      </p>
+
+      <h2>Ce que LoonieToonie comprend</h2>
+      <ul>
+        <li>
+          <strong>La TPS et la TVQ, à part.</strong> Elles vont dans <strong>Taxes et frais</strong> plutôt que d’être
+          mêlées aux prix. Dans Tendances, vous voyez ce que vous payez en taxes et frais chaque mois.
+        </li>
+        <li>
+          <strong>La consigne et les frais de sacs</strong> vont aussi dans Taxes et frais, chacun dans sa
+          sous-catégorie.
+        </li>
+        <li>
+          <strong>Les rabais et les coupons</strong> deviennent une ligne négative dans la catégorie du produit réduit.
+          Votre épicerie compte donc ce que vous avez vraiment payé.
+        </li>
+        <li>
+          <strong>Les prix taxes incluses</strong>, comme à la SAQ : aucune taxe n’est ajoutée en double.
+        </li>
+        <li>
+          <strong>Le comptant et la monnaie rendue</strong> sont ignorés : seul le total payé compte.
+        </li>
+        <li>
+          <strong>Les noms restent ceux du reçu.</strong> Le magasin et les articles gardent le nom imprimé, en français ou
+          en anglais.
+        </li>
+        <li>
+          <strong>Le total est vérifié.</strong> Si les articles ne donnent pas le total à 2 cents près, LoonieToonie
+          examine la photo de plus près. Vous vérifiez toujours le résultat avant de l’enregistrer.
+        </li>
+        <li>
+          <strong>Un reçu et sa transaction comptent une seule fois.</strong> Si vous importez aussi votre
+          <a href="releves/">relevé bancaire</a> ou synchronisez votre carte, le reçu est jumelé à la transaction.
+        </li>
+      </ul>
+
+      <h2>Comment numériser</h2>
+      <ol>
+        <li>
+          Dans l’application Android, touchez <strong>Numériser un reçu</strong>, puis <strong>Prendre une photo</strong>.
+          Posez le reçu à plat, bien éclairé, avec les quatre coins visibles. Un long reçu peut être photographié en
+          plusieurs parties.
+        </li>
+        <li>
+          Vous avez un reçu électronique ou une photo déjà prise? Touchez <strong>Choisir une photo ou un PDF</strong>.
+          Cela fonctionne aussi dans l’application Web, sur ordinateur.
+        </li>
+        <li>Vérifiez le magasin, la date, les articles et les catégories, puis enregistrez.</li>
+      </ol>
+      <p class="muted">Pas de reçu? Touchez <strong>Saisir à la main</strong>.</p>
+
+      <h2>Questions</h2>
+      <h3>Ma photo de reçu est-elle envoyée sur Internet?</h3>
+      <p>
+        Le texte du reçu est lu sur votre appareil. Seul ce texte est envoyé à Claude (Anthropic) pour trouver le magasin,
+        la date, les articles et les catégories. La photo n’est envoyée qu’une fois, si le texte seul n’a pas pu être lu
+        correctement. Elle est ensuite conservée dans votre propre Google Drive. Voyez la
+        <a href="confidentialite.html">politique de confidentialité</a> et
+        <a href="suivi-depenses-google-sheets.html">ce que contient votre feuille de calcul</a>.
+      </p>
+      <h3>Les reçus en anglais fonctionnent-ils aussi?</h3>
+      <p>
+        Oui. LoonieToonie lit les reçus en français, en anglais et en japonais, et l’application elle-même est offerte en
+        français et en anglais.
+      </p>
+      <h3>Combien de reçus puis-je numériser?</h3>
+      <p>
+        Le forfait gratuit comprend 15 numérisations de reçus par mois. Les forfaits Loonie et Toonie comprennent des
+        numérisations illimitées (utilisation raisonnable). Vous pouvez aussi saisir un reçu à la main en tout temps. Voyez
+        les <a href="./#forfaits">forfaits</a>.
+      </p>
+
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.loonietoonie.app&amp;hl=fr_CA">Obtenir l’application Android</a> ·
+        <a href="https://app.loonietoonietracker.com/">Ouvrir l’application Web</a>
+      </p>
+
+      <footer><a href="./">Accueil de LoonieToonie : suivi des dépenses</a></footer>
+    </main>
+  </body>
+</html>
