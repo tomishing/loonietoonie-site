@@ -24,6 +24,8 @@
 - [Page d'accueil en français](https://loonietoonietracker.com/fr/)
 - [Android app on Google Play](https://play.google.com/store/apps/details?id=com.loonietoonie.app)
 - [Web app](https://app.loonietoonietracker.com/)
+- [Bank statement guides](https://loonietoonietracker.com/statements/): how to download CSV or OFX/QFX transaction files from Canadian banks (Desjardins and Tangerine so far) and import them
+- [Guides des relevés bancaires](https://loonietoonietracker.com/fr/releves/)
 - [Privacy policy](https://loonietoonietracker.com/privacy.html)
 - [Terms of service](https://loonietoonietracker.com/terms.html)
 - [Delete your data](https://loonietoonietracker.com/delete.html)

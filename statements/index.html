@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Download your bank statement as CSV or OFX/QFX | LoonieToonie: Expense Tracker</title>
+    <meta
+      name="description"
+      content="How to download your transactions from a Canadian bank as a CSV or OFX/QFX file, and import them into LoonieToonie: Expense Tracker to see where your money goes. No bank sign-in needed."
+    />
+    <link rel="canonical" href="https://loonietoonietracker.com/statements/" />
+    <link rel="alternate" hreflang="en-CA" href="https://loonietoonietracker.com/statements/" />
+    <link rel="alternate" hreflang="fr-CA" href="https://loonietoonietracker.com/fr/releves/" />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <main>
+      <p class="lang-switch"><a href="../fr/releves/" hreflang="fr-CA" lang="fr-CA">Français</a></p>
+      <header>
+        <img class="logo" src="../loon-badge.png" alt="" width="56" height="56" />
+        <h1>Bank statement guides</h1>
+      </header>
+
+      <p>
+        Most Canadian banks let you download your transactions as a file. <strong>CSV</strong> opens in a spreadsheet,
+        and <strong>OFX/QFX</strong> is the format offered for Quicken or Microsoft Money. LoonieToonie: Expense Tracker
+        reads both, sorts each purchase into a category, and shows where your household's money goes. LoonieToonie
+        doesn't sign in to your bank to do this. You download the file yourself.
+      </p>
+
+      <h2>Choose your bank</h2>
+      <ul>
+        <li><a href="desjardins.html">Desjardins</a>: accounts and credit cards (AccèsD)</li>
+        <li><a href="tangerine.html">Tangerine</a></li>
+      </ul>
+      <p class="muted">
+        Each guide follows the bank's own help page or has been checked on the bank's website. Is your bank missing? Its
+        download screen probably works the same way: look for “Download transactions” or “Export” near your account
+        activity, then choose CSV or Quicken (OFX/QFX).
+      </p>
+
+      <h2 id="help-us">Help us add your bank</h2>
+      <p>
+        We couldn't find official download steps for RBC, TD, Scotiabank, BMO, National Bank, and others, so we need
+        someone with an account to show us. If you bank there, please email a screenshot of the download screen, with its list of file
+        formats open, to <a href="mailto:loonietoonietracker.dev@gmail.com?subject=Bank%20statement%20guide">loonietoonietracker.dev@gmail.com</a>.
+        Hide your account numbers and balances first: we only need the menu names and buttons. A French screenshot helps
+        too.
+      </p>
+
+      <h2 id="import">Import the file into LoonieToonie</h2>
+      <p>The steps are the same for every bank, in the Android app and in the web app.</p>
+      <ol>
+        <li>
+          Open <strong>Account</strong> → <strong>Accounts &amp; cards</strong> → <strong>Add an account or card</strong>.
+          Enter the bank, a name (for example “Visa” or “Chequing”), the type, and the last 4 digits. You do this once
+          per account or card.
+        </li>
+        <li>
+          Tap <strong>Import</strong> on that account. You can also go to <strong>Transactions</strong> →
+          <strong>Bank &amp; card</strong> → <strong>Import</strong>.
+        </li>
+        <li>Tap <strong>Choose a file</strong> and pick the file you downloaded (on Android, it's usually in Downloads).</li>
+        <li>
+          Under <strong>Check before importing</strong>, look at a few rows. LoonieToonie finds the date, description, and
+          amount columns on its own. If one looks wrong, tap <strong>Change</strong>.
+        </li>
+        <li>Tap <strong>Import</strong>. Each purchase gets a category, which you can change at any time.</li>
+      </ol>
+
+      <h2>Good to know</h2>
+      <ul>
+        <li>
+          <strong>Overlapping dates are fine.</strong> Transactions that are already in LoonieToonie are recognized and not
+          added twice, so you can simply download the last month or two each time.
+        </li>
+        <li>
+          <strong>Changed your mind?</strong> Every import can be undone under <strong>Import history</strong>.
+        </li>
+        <li>
+          <strong>Receipts and statements count once.</strong> A scanned receipt is matched with its card charge, so the
+          purchase isn't counted twice.
+        </li>
+        <li>
+          <strong>Privacy.</strong> The file is read on our server in Canada and then discarded. The transactions are saved
+          in a spreadsheet in your own Google Drive. Only new merchant names (not amounts or dates) are sent to the AI
+          model that suggests categories. See the <a href="../privacy.html">privacy policy</a>.
+        </li>
+        <li>
+          <strong>Rather not download files?</strong> The Loonie and Toonie plans sync your bank and cards automatically
+          on the web app. See the <a href="../#plans">plans</a>.
+        </li>
+      </ul>
+
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.loonietoonie.app">Get the Android app</a> ·
+        <a href="https://app.loonietoonietracker.com/">Open the web app</a>
+      </p>
+
+      <footer><a href="../">LoonieToonie: Expense Tracker home</a></footer>
+    </main>
+  </body>
+</html>

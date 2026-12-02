@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Télécharger votre relevé bancaire en CSV ou OFX/QFX | LoonieToonie : suivi des dépenses</title>
+    <meta
+      name="description"
+      content="Comment télécharger vos transactions d’une banque canadienne en fichier CSV ou OFX/QFX, puis les importer dans LoonieToonie : suivi des dépenses pour voir où va votre argent. Aucune connexion à votre banque."
+    />
+    <link rel="canonical" href="https://loonietoonietracker.com/fr/releves/" />
+    <link rel="alternate" hreflang="en-CA" href="https://loonietoonietracker.com/statements/" />
+    <link rel="alternate" hreflang="fr-CA" href="https://loonietoonietracker.com/fr/releves/" />
+    <link rel="icon" type="image/png" href="../../favicon.png" />
+    <link rel="stylesheet" href="../../style.css" />
+  </head>
+  <body>
+    <main>
+      <p class="lang-switch"><a href="../../statements/" hreflang="en" lang="en">English</a></p>
+      <header>
+        <img class="logo" src="../../loon-badge.png" alt="" width="56" height="56" />
+        <h1>Guides des relevés bancaires</h1>
+      </header>
+
+      <p>
+        La plupart des banques canadiennes vous permettent de télécharger vos transactions dans un fichier. Le format
+        <strong>CSV</strong> s’ouvre dans un tableur, et le format <strong>OFX/QFX</strong> est celui offert pour Quicken
+        ou Microsoft Money. LoonieToonie : suivi des dépenses lit les deux, classe chaque achat dans une catégorie et vous
+        montre où va l’argent de votre ménage. LoonieToonie ne se connecte pas à votre banque pour le faire : c’est vous
+        qui téléchargez le fichier.
+      </p>
+
+      <h2>Choisissez votre banque</h2>
+      <ul>
+        <li><a href="desjardins.html">Desjardins</a> : comptes et cartes de crédit (AccèsD)</li>
+        <li><a href="tangerine.html">Tangerine</a></li>
+      </ul>
+      <p class="muted">
+        Chaque guide suit la page d’aide de la banque ou a été vérifié sur son site. Votre banque n’y est pas? Son écran de
+        téléchargement fonctionne sans doute de la même façon : cherchez « Télécharger les transactions » ou « Exporter »
+        près de l’historique de votre compte, puis choisissez CSV ou Quicken (OFX/QFX).
+      </p>
+
+      <h2 id="aidez-nous">Aidez-nous à ajouter votre banque</h2>
+      <p>
+        Nous n’avons pas trouvé d’étapes officielles de téléchargement pour RBC, TD, la Banque Scotia, BMO, la Banque
+        Nationale et d’autres : nous avons besoin d’une personne qui y a un compte pour nous les montrer. Si c’est votre cas, envoyez-nous une
+        capture d’écran de la page de téléchargement, avec la liste des formats de fichier ouverte, à
+        <a href="mailto:loonietoonietracker.dev@gmail.com?subject=Guide%20de%20relev%C3%A9%20bancaire">loonietoonietracker.dev@gmail.com</a>.
+        Masquez d’abord vos numéros de compte et vos soldes : seuls les noms des menus et des boutons nous intéressent.
+        Une capture en anglais nous aide aussi.
+      </p>
+
+      <h2 id="importer">Importer le fichier dans LoonieToonie</h2>
+      <p>Les étapes sont les mêmes pour toutes les banques, dans l’application Android comme dans l’application Web.</p>
+      <ol>
+        <li>
+          Ouvrez <strong>Compte</strong> → <strong>Comptes et cartes</strong> → <strong>Ajouter un compte ou une
+          carte</strong>. Indiquez la banque, un nom (par exemple « Visa » ou « Chèques »), le type et les 4 derniers
+          chiffres. Vous le faites une seule fois par compte ou par carte.
+        </li>
+        <li>
+          Touchez <strong>Importer</strong> sur ce compte. Vous pouvez aussi aller dans <strong>Transactions</strong> →
+          <strong>Banque et carte</strong> → <strong>Importer</strong>.
+        </li>
+        <li>
+          Touchez <strong>Choisir un fichier</strong> et sélectionnez le fichier téléchargé (sur Android, il se trouve
+          habituellement dans Téléchargements).
+        </li>
+        <li>
+          Sous <strong>Vérifiez avant d’importer</strong>, regardez quelques lignes. LoonieToonie trouve lui-même les
+          colonnes de la date, de la description et du montant. Si l’une d’elles semble incorrecte, touchez
+          <strong>Modifier</strong>.
+        </li>
+        <li>Touchez <strong>Importer</strong>. Chaque achat reçoit une catégorie, que vous pouvez changer en tout temps.</li>
+      </ol>
+
+      <h2>Bon à savoir</h2>
+      <ul>
+        <li>
+          <strong>Les dates qui se chevauchent ne posent pas de problème.</strong> Les transactions déjà dans LoonieToonie
+          sont reconnues et ne sont pas ajoutées deux fois. Vous pouvez donc télécharger simplement le dernier mois ou les
+          deux derniers mois chaque fois.
+        </li>
+        <li>
+          <strong>Vous avez changé d’idée?</strong> Chaque importation peut être annulée dans
+          <strong>Historique des importations</strong>.
+        </li>
+        <li>
+          <strong>Un reçu et un relevé comptent une seule fois.</strong> Un reçu numérisé est jumelé à l’achat sur la
+          carte, pour que la dépense ne soit pas comptée deux fois.
+        </li>
+        <li>
+          <strong>Confidentialité.</strong> Le fichier est lu sur notre serveur au Canada, puis supprimé. Les transactions
+          sont enregistrées dans une feuille de calcul de votre propre Google Drive. Seuls les noms des nouveaux marchands
+          (pas les montants ni les dates) sont envoyés au modèle d’IA qui suggère les catégories. Consultez la
+          <a href="../confidentialite.html">politique de confidentialité</a>.
+        </li>
+        <li>
+          <strong>Vous préférez ne pas télécharger de fichiers?</strong> Les forfaits Loonie et Toonie synchronisent
+          automatiquement votre banque et vos cartes dans l’application Web. Voyez les <a href="../#forfaits">forfaits</a>.
+        </li>
+      </ul>
+
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.loonietoonie.app&amp;hl=fr_CA">Obtenir l’application Android</a> ·
+        <a href="https://app.loonietoonietracker.com/">Ouvrir l’application Web</a>
+      </p>
+
+      <footer><a href="../">Accueil de LoonieToonie : suivi des dépenses</a></footer>
+    </main>
+  </body>
+</html>
