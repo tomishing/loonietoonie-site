@@ -141,9 +141,21 @@ def bars(key: str, lang: str, note: dict[str, str] | None = None) -> str:
     return "\n".join(rows)
 
 
-BC_NOTE = {
-    "en": "* British Columbia's figure includes recreational vehicle purchases: Statistics Canada didn't publish that amount for British Columbia, so it couldn't be taken out.",
-    "fr": "* Le montant de la Colombie-Britannique comprend l’achat de véhicules récréatifs : Statistique Canada n’a pas publié ce montant pour cette province, il n’a donc pas pu être retiré.",
+def estimated(entry: dict) -> set[str]:
+    """Category keys with a line Statistics Canada suppressed and the app's build script estimated."""
+    return {e.split(":")[0] for e in entry.get("estimated", [])}
+
+
+EST_PROV = {c: estimated(p) for c, p in DATA["provinces"].items()}
+EST_TYPE = {t: estimated(DATA["household_types"][t]) for t in TYPES}
+STAR = "<sup>*</sup>"
+NOTE_PROV = {
+    "en": "* Estimated in part: Statistics Canada didn't publish one of the amounts that make up this figure (too unreliable), so it was estimated from the Canadian average.",
+    "fr": "* Estimé en partie : Statistique Canada n’a pas publié l’un des montants qui composent ce chiffre (trop peu fiable); il a été estimé à partir de la moyenne canadienne.",
+}
+NOTE_TYPE = {
+    "en": "* Estimated in part: Statistics Canada didn't publish one of the amounts that make up this figure (too unreliable), so it was estimated from the average of all households.",
+    "fr": "* Estimé en partie : Statistique Canada n’a pas publié l’un des montants qui composent ce chiffre (trop peu fiable); il a été estimé à partir de la moyenne de tous les ménages.",
 }
 
 
@@ -196,7 +208,7 @@ def full_table(lang: str) -> str:
     body = []
     for k in KEYS + ["total"]:
         name = LABEL[lang].get(k) or ("Total, all goods and services" if lang == "en" else "Total, tous les biens et services")
-        cells = "".join(f"<td>{money(val[c][k], lang)}{'<sup>*</sup>' if (k == 'entertainment' and c == 'BC') else ''}</td>" for c in ORDER + ["CA"])
+        cells = "".join(f"<td>{money(val[c][k], lang)}{STAR if k in EST_PROV[c] else ''}</td>" for c in ORDER + ["CA"])
         tag = ' class="row-total"' if k == "total" else ""
         body.append(f"            <tr{tag}><th scope=\"row\">{name}</th>{cells}</tr>")
     first = "Category" if lang == "en" else "Catégorie"
@@ -214,7 +226,7 @@ def types_table(lang: str) -> str:
     head = "".join(f"<th>{TYPE_LABEL[lang][t]}</th>" for t in TYPES)
     body = []
     for k in KEYS:
-        cells = "".join(f"<td>{money(types[t][k], lang) if k in types[t] else '—<sup>†</sup>'}</td>" for t in TYPES)
+        cells = "".join(f"<td>{money(types[t][k], lang) + (STAR if k in EST_TYPE[t] else '') if k in types[t] else '—'}</td>" for t in TYPES)
         body.append(f"            <tr><th scope=\"row\">{LABEL[lang][k]}</th>{cells}</tr>")
     first = "Category" if lang == "en" else "Catégorie"
     return f"""        <div class="table-scroll">
@@ -229,7 +241,7 @@ def types_table(lang: str) -> str:
 
 def chart(key: str, title: str, lang: str, note: bool = False) -> str:
     n = {"BC": "x"} if note else None
-    extra = f'\n        <p class="muted small">{BC_NOTE[lang]}</p>' if note else ""
+    extra = f'\n        <p class="muted small">{NOTE_PROV[lang]}</p>' if note else ""
     return f"""      <section class="chart" aria-label="{title}">
         <h3>{title}</h3>
         <div class="bars">
@@ -353,12 +365,12 @@ def page(lang: str) -> str:
       <h2>{t['k_table']}</h2>
       <p class="muted">{t['table_note']}</p>
 {full_table(lang)}
-      <p class="muted small">{BC_NOTE[lang]}</p>
+{f'      <p class="muted small">{NOTE_PROV[lang]}</p>' if any(EST_PROV[c] for c in ORDER) else ''}
 
       <h2>{t['k_types']}</h2>
       <p class="muted">{t['types_note']}</p>
 {types_table(lang)}
-      <p class="muted small">{'† Not published by Statistics Canada: part of this amount was too unreliable to publish.' if lang == 'en' else '† Non publié par Statistique Canada : une partie de ce montant était trop peu fiable pour être publiée.'}</p>
+{f'      <p class="muted small">{NOTE_TYPE[lang]}</p>' if any(EST_TYPE.values()) else ''}
 
       <h2>{t['k_inc']}</h2>
       <dl class="includes">
