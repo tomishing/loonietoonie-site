@@ -253,7 +253,7 @@ def chart(key: str, title: str, lang: str, note: bool = False) -> str:
 TEXT = {
     "en": dict(
         file="household-spending-canada.html", other="fr/depenses-des-menages.html", up="",
-        title=f"What Canadian households spend, by province ({PRICE} dollars) | LoonieToonie",
+        title=f"What Canadian households spend, by province ({PRICE} dollars) | LoonieToonie Tracker",
         desc=f"Average yearly household spending in each Canadian province: housing, groceries, dining out, transportation, utilities, and more. Statistics Canada's Survey of Household Spending, brought to {PRICE} prices.",
         h1="What Canadian households spend, by province",
         lead=f"How much does a household spend on groceries in Alberta, or on housing in British Columbia? These are the average yearly amounts per household in each province, from Statistics Canada's Survey of Household Spending ({SURVEY}), brought to {PRICE} prices.",
@@ -279,7 +279,7 @@ TEXT = {
     ),
     "fr": dict(
         file="fr/depenses-des-menages.html", other="household-spending-canada.html", up="../",
-        title=f"Ce que dépensent les ménages canadiens, par province (en dollars de {PRICE}) | LoonieToonie",
+        title=f"Ce que dépensent les ménages canadiens, par province (en dollars de {PRICE}) | LoonieToonie : suivi des dépenses",
         desc=f"Les dépenses annuelles moyennes des ménages dans chaque province : logement, épicerie, restaurants, transport, services publics et plus. Enquête sur les dépenses des ménages de Statistique Canada, aux prix de {PRICE}.",
         h1="Ce que dépensent les ménages canadiens, par province",
         lead=f"Combien un ménage dépense-t-il à l’épicerie au Québec, ou pour se loger en Colombie-Britannique? Voici les montants annuels moyens par ménage dans chaque province, tirés de l’Enquête sur les dépenses des ménages de Statistique Canada ({SURVEY}), aux prix de {PRICE}.",
