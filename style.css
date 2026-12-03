@@ -898,3 +898,122 @@ footer {
     justify-content: center;
   }
 }
+
+/* Data pages (household spending by province): bar charts and wide tables */
+
+.data-page h3 {
+  margin: 1.6em 0 0.6em;
+  font-size: 1.05rem;
+}
+
+.small {
+  font-size: 0.85rem;
+}
+
+.bars {
+  display: grid;
+  gap: 6px;
+}
+
+.bar-row {
+  display: grid;
+  grid-template-columns: minmax(0, 11rem) minmax(0, 1fr) 5.5rem;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+
+.bar-label {
+  color: var(--text-h);
+  overflow-wrap: anywhere;
+}
+
+.bar-track {
+  height: 14px;
+  border-radius: 4px;
+  background: var(--accent-soft);
+}
+
+.bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--accent);
+}
+
+.bar-value {
+  color: var(--text-h);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.bar-canada {
+  font-weight: 700;
+}
+
+.bar-canada .bar-fill {
+  background: var(--muted);
+}
+
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.data-table {
+  min-width: 640px;
+  font-size: 0.85rem;
+}
+
+.data-table th,
+.data-table td {
+  white-space: nowrap;
+}
+
+.data-table td {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.data-table thead th {
+  vertical-align: bottom;
+  white-space: normal;
+  min-width: 5.5rem;
+  color: var(--text-h);
+}
+
+.data-table tbody th {
+  position: sticky;
+  left: 0;
+  background: var(--surface);
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+.data-table .row-total th,
+.data-table .row-total td {
+  font-weight: 700;
+  border-top: 2px solid var(--border);
+}
+
+.includes dt {
+  margin-top: 0.8em;
+  color: var(--text-h);
+  font-weight: 700;
+}
+
+.includes dd {
+  margin: 0.2em 0 0;
+}
+
+@media (max-width: 560px) {
+  .bar-row {
+    grid-template-columns: minmax(0, 8rem) minmax(0, 1fr) 5rem;
+    gap: 8px;
+    font-size: 0.8rem;
+  }
+}

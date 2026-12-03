@@ -24,6 +24,7 @@
 - [Page d'accueil en français](https://loonietoonietracker.com/fr/)
 - [Android app on Google Play](https://play.google.com/store/apps/details?id=com.loonietoonie.app)
 - [Web app](https://app.loonietoonietracker.com/)
+- [What Canadian households spend, by province](https://loonietoonietracker.com/household-spending-canada.html): average yearly household spending by province and category (housing, groceries, dining out, transportation, utilities, and more), from Statistics Canada's Survey of Household Spending 2023 at 2025 prices; French: https://loonietoonietracker.com/fr/depenses-des-menages.html
 - [Google Sheets expense tracker](https://loonietoonietracker.com/google-sheets-expense-tracker.html): what LoonieToonie saves in the user's own Google Sheet, and how it compares with a spreadsheet template
 - [Numériser vos reçus du Québec](https://loonietoonietracker.com/fr/numeriser-recus.html): how Québec receipts are read (in French): TPS/TVQ and bottle deposits kept apart, member discounts, SAQ prices with taxes included, with a worked example
 - [Bank statement guides](https://loonietoonietracker.com/statements/): how to download CSV or OFX/QFX transaction files from Canadian banks (BMO, CIBC, Desjardins, National Bank, RBC, Scotiabank, Tangerine, TD) and import them
