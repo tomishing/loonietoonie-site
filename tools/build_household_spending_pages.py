@@ -20,6 +20,9 @@ DATA = json.loads((BACKEND / "app/reference/household_spending.json").read_text(
 sys.path.insert(0, str(BACKEND / "scripts"))
 from build_household_spending import download  # noqa: E402
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from analytics import apply as add_counter  # noqa: E402
+
 ROWS = download("11100222")
 CAT = "Household expenditures, summary-level categories"
 SURVEY, PRICE = str(DATA["survey_year"]), str(DATA["price_year"])
@@ -400,7 +403,7 @@ def page(lang: str) -> str:
 
 
 for lang in ("en", "fr"):
-    (SITE / TEXT[lang]["file"]).write_text(page(lang))
+    (SITE / TEXT[lang]["file"]).write_text(add_counter(page(lang)))
 print({c: val[c]["total"] for c in ORDER + ["CA"]})
 for lang in ("en", "fr"):
     for f in findings(lang):
