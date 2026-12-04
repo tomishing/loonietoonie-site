@@ -317,7 +317,7 @@ def page(lang: str) -> str:
         "name": t["h1"] + (f" ({PRICE} dollars)" if lang == "en" else f" (en dollars de {PRICE})"),
         "description": t["desc"], "url": canon, "inLanguage": "en-CA" if lang == "en" else "fr-CA",
         "temporalCoverage": SURVEY, "spatialCoverage": {"@type": "Place", "name": "Canada"},
-        "creator": {"@type": "Organization", "name": "LoonieToonie", "url": "https://loonietoonietracker.com/"},
+        "creator": {"@type": "Organization", "name": "LoonieToonie Tracker", "url": "https://loonietoonietracker.com/"},
         "isBasedOn": [f"https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid={p}" for p in ("1110022201", "1110022401", "1810000501")],
         "license": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
     }

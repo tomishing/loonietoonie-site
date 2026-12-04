@@ -1,6 +1,6 @@
 # LoonieToonie: Expense Tracker
 
-> LoonieToonie (LoonieToonie: Expense Tracker; in French, "LoonieToonie : suivi des dépenses") is an expense tracker made for Canadian households, on Android and the web. It shows where a household's money actually goes: spending by category, by store, and month by month, from bank and card sync, scanned receipts, and bank statement files. It has no budgets to set up and no ads, and the user's records stay in a spreadsheet in their own Google Drive.
+> LoonieToonie Tracker (Google Play title "LoonieToonie: Expense Tracker"; in French, "LoonieToonie : suivi des dépenses"; short name LoonieToonie) is an expense tracker made for Canadian households, on Android and the web. It shows where a household's money actually goes: spending by category, by store, and month by month, from bank and card sync, scanned receipts, and bank statement files. It has no budgets to set up and no ads, and the user's records stay in a spreadsheet in their own Google Drive.
 
 - Platforms: Android app (Google Play) and a web app that works in any browser, including on iPhone, iPad, Mac, and PC. Both share the same data through the user's Google account. There is no native iPhone app yet.
 - Bank and card sync: through Plaid, with major Canadian banks and many credit unions. Without it, users can import CSV or OFX/QFX statement files from their bank.
