@@ -222,6 +222,29 @@ footer {
   text-transform: uppercase;
 }
 
+.hero-quote {
+  max-width: 34em;
+  margin: 0 0 20px;
+  padding-left: 14px;
+  border-left: 3px solid #ffb3cb;
+}
+
+.hero-quote blockquote {
+  margin: 0;
+}
+
+.hero-quote p {
+  margin: 0;
+  font-size: 1.05rem;
+  font-style: italic;
+}
+
+.hero-quote figcaption {
+  margin-top: 6px;
+  color: #ffb3cb;
+  font-size: 0.85rem;
+}
+
 .hero h1 {
   margin: 0;
   color: #fff;
