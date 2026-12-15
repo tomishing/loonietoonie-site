@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Receipt Scanner App for Canada: Every Item Categorized | LoonieToonie Tracker</title>
+    <meta
+      name="description"
+      content="Scan grocery, pharmacy and store receipts with LoonieToonie: Expense Tracker. Every item gets its own category, GST, HST and PST are kept apart, and the total is checked to the cent. Free plan with 15 receipt scans a month."
+    />
+    <link rel="canonical" href="https://loonietoonietracker.com/receipt-scanner.html" />
+    <link rel="alternate" hreflang="en-CA" href="https://loonietoonietracker.com/receipt-scanner.html" />
+    <link rel="alternate" hreflang="fr-CA" href="https://loonietoonietracker.com/fr/numeriser-recus.html" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "en-CA",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is my receipt photo sent over the internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The receipt text is read on your device. Only that text is sent to Claude (Anthropic) to find the store, date, items and categories. The photo is sent once, only if the text alone could not be read correctly. It is then kept in your own Google Drive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it read French receipts too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. LoonieToonie reads receipts in English, French and Japanese, and the app itself is available in English and French."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many receipts can I scan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Free plan includes 15 receipt scans a month. The Loonie and Toonie plans include unlimited scans (fair use). You can also enter a receipt by hand at any time."
+          }
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <main>
+      <p class="lang-switch"><a href="fr/numeriser-recus.html" hreflang="fr-CA" lang="fr-CA">Français</a></p>
+      <header>
+        <img class="logo" src="loon-badge.png" alt="" width="56" height="56" />
+        <h1>A receipt scanner that sorts every item, not just the total</h1>
+      </header>
+
+      <p>
+        A grocery receipt holds much more than a total: taxed and untaxed items, GST or HST, deposits, coupons, member
+        discounts. <strong>LoonieToonie: Expense Tracker</strong> reads all of it from a photo, puts each item in a category
+        and keeps the taxes apart, so you see where your household's money really goes.
+      </p>
+
+      <h2>An example</h2>
+      <p class="muted">A made-up receipt from a Toronto grocery store. Categories are suggestions you can change.</p>
+      <table>
+        <thead>
+          <tr><th>On the receipt</th><th>Amount</th><th>Category</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>MILK 2% 2L</td><td>5.49</td><td>Groceries › Dairy &amp; Eggs</td></tr>
+          <tr><td>WHITE BREAD SLICED</td><td>3.99</td><td>Groceries › Bakery</td></tr>
+          <tr><td>BANANAS 1.234 kg @ 1.74/kg</td><td>2.15</td><td>Groceries › Fresh Fruit &amp; Vegetables</td></tr>
+          <tr><td>POTATO CHIPS 200G</td><td>4.49</td><td>Groceries › Snacks &amp; Sweets</td></tr>
+          <tr><td>COUPON CHIPS</td><td>-1.00</td><td>Groceries › Snacks &amp; Sweets</td></tr>
+          <tr><td>HST 13%</td><td>0.45</td><td>Tax &amp; Fees › Sales Tax</td></tr>
+          <tr><td><strong>TOTAL</strong></td><td><strong>15.57</strong></td><td>The lines add up to the total exactly</td></tr>
+        </tbody>
+      </table>
+      <p class="muted">
+        The subtotal, the payment method and the store's GST/HST number do not become items.
+      </p>
+
+      <h2>What LoonieToonie understands</h2>
+      <ul>
+        <li>
+          <strong>GST, HST and PST, kept apart.</strong> They go to <strong>Tax &amp; Fees</strong> instead of being mixed
+          into prices. In Patterns, you see what you pay in taxes and fees each month.
+        </li>
+        <li>
+          <strong>Deposits, eco fees and bag fees</strong> also go to Tax &amp; Fees, each in its own subcategory.
+        </li>
+        <li>
+          <strong>Discounts and coupons</strong> become a negative line in the category of the item they reduce, so your
+          grocery spending shows what you actually paid.
+        </li>
+        <li>
+          <strong>Prices with tax included</strong> are not taxed twice.
+        </li>
+        <li>
+          <strong>Cash and change</strong> are ignored: only the amount paid counts.
+        </li>
+        <li>
+          <strong>Names stay as printed.</strong> The store and the items keep the names on the receipt, in English or
+          French.
+        </li>
+        <li>
+          <strong>The total is checked.</strong> If the items do not add up to the total within 2 cents, LoonieToonie
+          takes a closer look at the photo. You always review the result before saving it.
+        </li>
+        <li>
+          <strong>A receipt and its bank charge count once.</strong> If you also import your
+          <a href="statements/">bank statement</a> or sync your card, the receipt is matched with the transaction.
+        </li>
+      </ul>
+
+      <h2>How to scan</h2>
+      <ol>
+        <li>
+          In the Android app, tap <strong>Scan a receipt</strong>, then <strong>Take photo</strong>. Lay the receipt
+          flat in good light with all four corners showing. A long receipt can be photographed in parts.
+        </li>
+        <li>
+          Have an e-receipt or a photo you already took? Tap <strong>Choose photo or PDF</strong>. This also works in the
+          web app on a computer.
+        </li>
+        <li>Check the store, date, items and categories, then save.</li>
+      </ol>
+      <p class="muted">No receipt? Tap <strong>Enter by hand</strong>.</p>
+
+      <h2>Questions</h2>
+      <h3>Is my receipt photo sent over the internet?</h3>
+      <p>
+        The receipt text is read on your device. Only that text is sent to Claude (Anthropic) to find the store, date,
+        items and categories. The photo is sent once, only if the text alone could not be read correctly. It is then kept
+        in your own Google Drive. See the <a href="privacy.html">privacy policy</a> and
+        <a href="google-sheets-expense-tracker.html">what your spreadsheet holds</a>.
+      </p>
+      <h3>Does it read French receipts too?</h3>
+      <p>
+        Yes. LoonieToonie reads receipts in English, French and Japanese, and the app itself is available in English and
+        French. For Québec receipts (TPS, TVQ, SAQ prices), see the
+        <a href="fr/numeriser-recus.html" hreflang="fr-CA" lang="fr-CA">French page on Québec receipts</a>.
+      </p>
+      <h3>How many receipts can I scan?</h3>
+      <p>
+        The Free plan includes 15 receipt scans a month. The Loonie and Toonie plans include unlimited scans (fair use).
+        You can also enter a receipt by hand at any time. See the <a href="./#plans">plans</a>.
+      </p>
+
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.loonietoonie.app">Get the Android app</a> ·
+        <a href="https://app.loonietoonietracker.com/">Open the web app</a>
+      </p>
+
+      <footer><a href="./">LoonieToonie Tracker home</a></footer>
+    </main>
+    <!-- visit counter -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f535a2948a2a4d5385c4b629b05d18db"}'></script>
+    <!-- /visit counter -->
+  </body>
+</html>
