@@ -278,7 +278,7 @@ TEXT = {
         k_src="Source",
         src=f'Adapted from Statistics Canada, <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110022201">Table 11-10-0222-01</a> (household spending by province), <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110022401">Table 11-10-0224-01</a> (by household type), and <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000501">Table 18-10-0005-01</a> (Consumer Price Index), under the <a href="https://www.statcan.gc.ca/en/terms-conditions/open-licence">Statistics Canada Open Licence</a>. This does not constitute an endorsement by Statistics Canada of this product. Categories were grouped by LoonieToonie as described above.',
         cta1="Get the Android app", cta2="Open the web app", home="LoonieToonie: Expense Tracker home",
-        play="https://play.google.com/store/apps/details?id=com.loonietoonie.app",
+        play="https://play.google.com/store/apps/details?id=com.loonietoonie.app&amp;referrer=utm_source%3Dloonietoonietracker.com%26utm_medium%3Dwebsite%26utm_campaign%3Dhousehold-spending",
     ),
     "fr": dict(
         file="fr/depenses-des-menages.html", other="household-spending-canada.html", up="../",
@@ -304,7 +304,7 @@ TEXT = {
         k_src="Source",
         src=f'Adapté de Statistique Canada, <a href="https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1110022201">tableau 11-10-0222-01</a> (dépenses des ménages par province), <a href="https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1110022401">tableau 11-10-0224-01</a> (par type de ménage) et <a href="https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000501">tableau 18-10-0005-01</a> (Indice des prix à la consommation), selon la <a href="https://www.statcan.gc.ca/fr/conditions-utilisation/licence-ouverte">Licence ouverte de Statistique Canada</a>. Ceci ne constitue pas une approbation de ce produit par Statistique Canada. Les catégories ont été regroupées par LoonieToonie comme décrit ci-dessus.',
         cta1="Obtenir l’application Android", cta2="Ouvrir l’application Web", home="Accueil de LoonieToonie : suivi des dépenses",
-        play="https://play.google.com/store/apps/details?id=com.loonietoonie.app&amp;hl=fr_CA",
+        play="https://play.google.com/store/apps/details?id=com.loonietoonie.app&amp;hl=fr_CA&amp;referrer=utm_source%3Dloonietoonietracker.com%26utm_medium%3Dwebsite%26utm_campaign%3Dhousehold-spending-fr",
     ),
 }
 
